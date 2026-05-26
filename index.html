@@ -1,0 +1,3337 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>المرجع الشامل لـ HTML و CSS - دليل عملي متكامل</title>
+    <meta name="description" content="دليل تفصيلي ومنظم لتعلم HTML و CSS مع أمثلة حية وتمارين تفاعلية">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- مؤشر التقدم -->
+    <div class="progress-indicator" id="progressBar"></div>
+
+    <!-- زر الفهرس المتحرك -->
+    <button id="toggle-index" title="إظهار/إخفاء الفهرس">
+        📚
+    </button>
+
+    <!-- الفهرس التفاعلي الجانبي -->
+    <nav id="interactive-index">
+        <div class="index-header">
+            <h2>🔍 فهرس سريع</h2>
+        </div>
+        <div class="index-links">
+            <a href="#shared-section" class="index-link shared">
+                <span class="index-icon">⚙️</span>
+                <span>المشتركات</span>
+            </a>
+            <a href="#html-section" class="index-link html">
+                <span class="index-icon">🏗️</span>
+                <span>HTML</span>
+            </a>
+            <a href="#css-section" class="index-link css">
+                <span class="index-icon">🎨</span>
+                <span>CSS</span>
+            </a>
+            <a href="#exercises-section" class="index-link exercises">
+                <span class="index-icon">🎯</span>
+                <span>التمارين</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- الحاوية الرئيسية -->
+    <div class="main-container">
+        <!-- العنوان الرئيسي -->
+        <header class="main-header">
+            <h1>المرجع الشامل لـ HTML و CSS</h1>
+            <p class="lead">دليل تفصيلي وعملي لتعلم تطوير الويب من الصفر إلى الاحتراف. يحتوي على شروح واضحة، أمثلة حية، وتمارين تفاعلية مع حلول.</p>
+        </header>
+
+        <!-- === القسم 1: المشتركات === -->
+        <section id="shared-section" class="main-section">
+            <div class="section-badge">القسم المشترك</div>
+            <div class="section-header">
+                <div class="section-icon">⚙️</div>
+                <h2 class="section-title">الإعدادات والأساسيات المشتركة</h2>
+            </div>
+            <div class="section-intro">
+                <p>هذا القسم يحتوي على الإعدادات الأساسية والمفاهيم المشتركة بين HTML و CSS التي يجب فهمها قبل البدء في التعلم.</p>
+            </div>
+            
+            <!-- محتوى القسم المشترك -->
+ <div class="shared-content">
+    <!-- مفاهيم أساسية -->
+    <div class="concept-card">
+        <h3>📚 مفاهيم أساسية في تطوير الويب</h3>
+        <div class="concept-grid">
+            <div class="concept-item">
+                <h4>🌐 ما هو الويب؟</h4>
+                <p>الويب هو نظام من المستندات المترابطة عبر الإنترنت، يمكن الوصول إليها عبر متصفح الويب.</p>
+            </div>
+            <div class="concept-item">
+                <h4>🔗 كيف يعمل الويب؟</h4>
+                <p>1. المستخدم يطلب صفحة → 2. المتصفح يرسل طلب → 3. الخادم يستجيب → 4. المتصفح يعرض الصفحة</p>
+            </div>
+            <div class="concept-item">
+                <h4>🏗️ HTML & CSS</h4>
+                <p>HTML = الهيكل والعظام (المحتوى)<br>CSS = المظهر والملابس (التصميم)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- الألوان في الويب -->
+    <div class="colors-section">
+        <h3>🎨 نظام الألوان في الويب</h3>
+        
+        <div class="color-systems">
+            <div class="color-system">
+                <h4>1. الأسماء (Named Colors)</h4>
+                <div class="color-examples">
+                    <div class="color-box" style="background: red; color: white;">Red</div>
+                    <div class="color-box" style="background: blue; color: white;">Blue</div>
+                    <div class="color-box" style="background: green; color: white;">Green</div>
+                    <div class="color-box" style="background: gold; color: black;">Gold</div>
+                </div>
+                <p>أسماء إنجليزية محددة مثل: red, blue, green, gold, silver, orange, yellow</p>
+            </div>
+            
+            <div class="color-system">
+                <h4>2. النظام السداس عشري (HEX)</h4>
+                <div class="color-examples">
+                    <div class="color-box" style="background: #FF0000; color: white;">#FF0000</div>
+                    <div class="color-box" style="background: #00FF00; color: black;">#00FF00</div>
+                    <div class="color-box" style="background: #0000FF; color: white;">#0000FF</div>
+                    <div class="color-box" style="background: #FF69B4; color: white;">#FF69B4</div>
+                </div>
+                <p>#RRGGBB حيث RR=أحمر، GG=أخضر، BB=أزرق (قيم من 00 إلى FF)</p>
+            </div>
+            
+            <div class="color-system">
+                <h4>3. نظام RGB</h4>
+                <div class="color-examples">
+                    <div class="color-box" style="background: rgb(255,0,0); color: white;">rgb(255,0,0)</div>
+                    <div class="color-box" style="background: rgb(0,255,0); color: black;">rgb(0,255,0)</div>
+                    <div class="color-box" style="background: rgb(0,0,255); color: white;">rgb(0,0,255)</div>
+                    <div class="color-box" style="background: rgb(255,105,180); color: white;">rgb(255,105,180)</div>
+                </div>
+                <p>rgb(red, green, blue) حيث القيم من 0 إلى 255</p>
+            </div>
+        </div>
+        
+        <!-- جدول الألوان الشائعة -->
+        <div class="color-table-container">
+            <h4>🎯 الألوان الشائعة واستخداماتها</h4>
+            <table class="common-colors-table">
+                <thead>
+                    <tr>
+                        <th>اللون</th>
+                        <th>القيمة HEX</th>
+                        <th>القيمة RGB</th>
+                        <th>الاستخدام الشائع</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="color-dot" style="background: #FF0000;"></span> أحمر</td>
+                        <td><code>#FF0000</code></td>
+                        <td><code>rgb(255,0,0)</code></td>
+                        <td>أخطاء، تحذيرات، أزرار مهمة</td>
+                    </tr>
+                    <tr>
+                        <td><span class="color-dot" style="background: #008000;"></span> أخضر</td>
+                        <td><code>#008000</code></td>
+                        <td><code>rgb(0,128,0)</code></td>
+                        <td>نجاح، تأكيد، متاح</td>
+                    </tr>
+                    <tr>
+                        <td><span class="color-dot" style="background: #0000FF;"></span> أزرق</td>
+                        <td><code>#0000FF</code></td>
+                        <td><code>rgb(0,0,255)</code></td>
+                        <td>روابط، ثقة، احترافية</td>
+                    </tr>
+                    <tr>
+                        <td><span class="color-dot" style="background: #FFFF00;"></span> أصفر</td>
+                        <td><code>#FFFF00</code></td>
+                        <td><code>rgb(255,255,0)</code></td>
+                        <td>تحذيرات، تنبيهات</td>
+                    </tr>
+                    <tr>
+                        <td><span class="color-dot" style="background: #000000;"></span> أسود</td>
+                        <td><code>#000000</code></td>
+                        <td><code>rgb(0,0,0)</code></td>
+                        <td>نصوص رئيسية</td>
+                    </tr>
+                    <tr>
+                        <td><span class="color-dot" style="background: #FFFFFF; border: 1px solid #ddd;"></span> أبيض</td>
+                        <td><code>#FFFFFF</code></td>
+                        <td><code>rgb(255,255,255)</code></td>
+                        <td>خلفيات، نصوص على خلفيات داكنة</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- إرشادات مهمة -->
+    <div class="guidelines">
+        <h3>💡 إرشادات عامة مهمة</h3>
+        <div class="guidelines-list">
+            <div class="guideline">
+                <div class="guideline-icon">✅</div>
+                <div class="guideline-content">
+                    <h4>التسمية الصحيحة للملفات</h4>
+                    <p>استخدم أسماء وصفتية بالإنجليزية، بدون مسافات (استبدلها بشرطة - أو _)</p>
+                    <p><strong>خطأ:</strong> صفحتي الأولى.html ← <strong>صح:</strong> my-first-page.html</p>
+                </div>
+            </div>
+            
+            <div class="guideline">
+                <div class="guideline-icon">📁</div>
+                <div class="guideline-content">
+                    <h4>تنظيم الملفات</h4>
+                    <p>أنشئ مجلدات منظمة للمشروع:</p>
+                    <pre style="background: #f5f5f5; padding: 10px; border-radius: 5px;">
+project/
+├── index.html
+├── css/
+│   └── style.css
+├── images/
+│   └── logo.png
+└── js/
+    └── script.js</pre>
+                </div>
+            </div>
+            
+            <div class="guideline">
+                <div class="guideline-icon">🔍</div>
+                <div class="guideline-content">
+                    <h4>اختبار المتصفحات</h4>
+                    <p>اختبر موقعك على متصفحات مختلفة (Chrome, Firefox, Edge) وعلى أجهزة مختلفة</p>
+                </div>
+            </div>
+            
+            <div class="guideline">
+                <div class="guideline-icon">⚡</div>
+                <div class="guideline-content">
+                    <h4>أفضل الممارسات</h4>
+                    <ul>
+                        <li>استخدم تعليقات في الكود لتوضيح الأقسام</li>
+                        <li>حافظ على تنسيق ثابت للكود (indentation)</li>
+                        <li>استخدم meta tags لتحسين SEO</li>
+                        <li>تأكد من أن الموقع متجاوب مع الجوال</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+        </section>
+
+        <!-- === القسم 2: HTML === -->
+        <section id="html-section" class="main-section">
+            <div class="section-badge">HTML</div>
+            <div class="section-header">
+                <div class="section-icon">🏗️</div>
+                <h2 class="section-title">لغة ترميز النص التشعبي (HTML)</h2>
+            </div>
+            <div class="section-intro">
+                <p>HTML هي الهيكل العظمي لأي صفحة ويب. في هذا القسم ستتعلم جميع الوسوم الأساسية والخصائص المهمة لبناء صفحات ويب متكاملة.</p>
+            </div>
+            
+            <!-- محتوى HTML سيتم إضافته هنا -->
+<div class="html-content">
+    <!-- مقدمة HTML -->
+    <div class="html-intro">
+        <div class="intro-box">
+            <h3>📝 ما هي HTML؟</h3>
+            <p>HTML (لغة ترميز النص التشعبي) هي اللغة الأساسية لبناء صفحات الويب. تستخدم <strong>وسوم (Tags)</strong> لوصف محتوى الصفحة وهيكلها.</p>
+        </div>
+        
+        <div class="intro-box">
+            <h3>🏗️ هيكل HTML الأساسي</h3>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ar"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;عنوان الصفحة&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    محتوى الصفحة يظهر هنا
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </div>
+    </div>
+
+    <!-- جدول الوسوم الأساسية -->
+    <div class="tags-table-section">
+        <h3>🗂️ الوسوم الأساسية في HTML</h3>
+        
+        <div class="table-container">
+            <table class="tags-table">
+                <thead>
+                    <tr>
+                        <th width="15%">الوسم</th>
+                        <th width="25%">الوصف</th>
+                        <th width="35%">الاستخدام</th>
+                        <th width="25%">مثال</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- العناوين -->
+                    <tr>
+                        <td><code>&lt;h1&gt; إلى &lt;h6&gt;</code></td>
+                        <td>عناوين بمستويات مختلفة</td>
+                        <td>عناوين الأقسام (h1 رئيسي، h6 فرعي)</td>
+                        <td><code>&lt;h1&gt;عنوان رئيسي&lt;/h1&gt;</code></td>
+                    </tr>
+                    
+                    <!-- الفقرات -->
+                    <tr>
+                        <td><code>&lt;p&gt;</code></td>
+                        <td>فقرة نصية</td>
+                        <td>لعرض النصوص الطويلة</td>
+                        <td><code>&lt;p&gt;هذه فقرة نصية&lt;/p&gt;</code></td>
+                    </tr>
+                    
+                    <!-- الروابط -->
+                    <tr>
+                        <td><code>&lt;a&gt;</code></td>
+                        <td>رابط تشعبي</td>
+                        <td>لربط صفحات أو مواقع</td>
+                        <td><code>&lt;a href="page.html"&gt;رابط&lt;/a&gt;</code></td>
+                    </tr>
+                    
+                    <!-- الصور -->
+                    <tr>
+                        <td><code>&lt;img&gt;</code></td>
+                        <td>إدراج صورة</td>
+                        <td>لإظهار الصور في الصفحة</td>
+                        <td><code>&lt;img src="image.jpg" alt="وصف"&gt;</code></td>
+                    </tr>
+                    
+                    <!-- القوائم -->
+                    <tr>
+                        <td><code>&lt;ul&gt; &lt;ol&gt; &lt;li&gt;</code></td>
+                        <td>قوائم غير مرقبة ومرقبة</td>
+                        <td>لعرض العناصر في قوائم</td>
+                        <td><code>&lt;ul&gt;&lt;li&gt;عنصر&lt;/li&gt;&lt;/ul&gt;</code></td>
+                    </tr>
+                    
+                    <!-- الجداول -->
+                    <tr>
+                        <td><code>&lt;table&gt; &lt;tr&gt; &lt;td&gt; &lt;th&gt;</code></td>
+                        <td>جداول البيانات</td>
+                        <td>لعرض البيانات في صفوف وأعمدة</td>
+                        <td><code>&lt;table&gt;&lt;tr&gt;&lt;td&gt;خلية&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></td>
+                    </tr>
+                    
+                    <!-- النماذج -->
+                    <tr>
+                        <td><code>&lt;form&gt; &lt;input&gt;</code></td>
+                        <td>نماذج الإدخال</td>
+                        <td>لجمع بيانات المستخدم</td>
+                        <td><code>&lt;input type="text"&gt;</code></td>
+                    </tr>
+                    
+                    <!-- الأقسام -->
+                    <tr>
+                        <td><code>&lt;div&gt; &lt;span&gt;</code></td>
+                        <td>حاويات عامة</td>
+                        <td>لتجميع وتنظيم المحتوى</td>
+                        <td><code>&lt;div&gt;محتوى&lt;/div&gt;</code></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- شرح مفصل للوسوم -->
+    <div class="detailed-tags">
+        <h3>🔍 شرح مفصل لأهم الوسوم</h3>
+        
+        <div class="tag-details-container">
+            <!-- وسم العنوان -->
+            <div class="tag-detail-card">
+                <div class="tag-header">
+                    <h4><code>&lt;h1&gt; - &lt;h6&gt;</code> العناوين</h4>
+                    <span class="tag-level">أهمية: ⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="tag-content">
+                    <p>تستخدم لعناوين المحتوى بمستويات مختلفة. <code>&lt;h1&gt;</code> هو الأهم ويجب أن يكون واحد فقط في الصفحة.</p>
+                    <div class="tag-example">
+                        <h5>مثال:</h5>
+                        <pre><code>&lt;h1&gt;الدورة التعليمية&lt;/h1&gt;
+&lt;h2&gt;الدرس الأول&lt;/h2&gt;
+&lt;h3&gt;مقدمة في HTML&lt;/h3&gt;</code></pre>
+                        <div class="example-result">
+                            <h1 style="font-size: 2em; margin: 10px 0;">الدورة التعليمية</h1>
+                            <h2 style="font-size: 1.5em; margin: 8px 0;">الدرس الأول</h2>
+                            <h3 style="font-size: 1.2em; margin: 6px 0;">مقدمة في HTML</h3>
+                        </div>
+                    </div>
+                    <div class="tag-attributes">
+                        <h5>الخصائص الشائعة:</h5>
+                        <ul>
+                            <li><code>align="left|center|right"</code> - محاذاة النص</li>
+                            <li><code>dir="rtl|ltr"</code> - اتجاه النص</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- وسم الفقرة -->
+            <div class="tag-detail-card">
+                <div class="tag-header">
+                    <h4><code>&lt;p&gt;</code> الفقرة</h4>
+                    <span class="tag-level">أهمية: ⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="tag-content">
+                    <p>يستخدم لعرض الفقرات النصية. يضيف مسافات قبل وبعد الفقرة تلقائياً.</p>
+                    <div class="tag-example">
+                        <h5>مثال:</h5>
+                        <pre><code>&lt;p&gt;هذه فقرة نصية تحتوي على معلومات مهمة.&lt;/p&gt;
+&lt;p align="center"&gt;هذه فقرة في المنتصف&lt;/p&gt;</code></pre>
+                        <div class="example-result">
+                            <p style="margin: 10px 0;">هذه فقرة نصية تحتوي على معلومات مهمة.</p>
+                            <p style="text-align: center; margin: 10px 0;">هذه فقرة في المنتصف</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- وسم الرابط -->
+            <div class="tag-detail-card">
+                <div class="tag-header">
+                    <h4><code>&lt;a&gt;</code> الروابط</h4>
+                    <span class="tag-level">أهمية: ⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="tag-content">
+                    <p>يستخدم لإنشاء روابط بين الصفحات أو لروابط داخلية.</p>
+                    <div class="tag-example">
+                        <h5>مثال:</h5>
+                        <pre><code>&lt;a href="https://www.google.com" target="_blank"&gt;
+    اذهب إلى Google
+&lt;/a&gt;</code></pre>
+                        <div class="example-result">
+                            <a href="https://www.google.com" target="_blank" style="color: #1565C0; text-decoration: none; background: #E3F2FD; padding: 8px 15px; border-radius: 5px; display: inline-block;">
+    اذهب إلى Google
+</a>
+                        </div>
+                    </div>
+                    <div class="tag-attributes">
+                        <h5>الخصائص الأساسية:</h5>
+                        <ul>
+                            <li><code>href="URL"</code> - عنوان الصفحة المراد ربطها</li>
+                            <li><code>target="_blank"</code> - يفتح الرابط في نافذة جديدة</li>
+                            <li><code>title="نص"</code> - نص يظهر عند تمرير الماوس</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- وسم الصورة -->
+            <div class="tag-detail-card">
+                <div class="tag-header">
+                    <h4><code>&lt;img&gt;</code> الصور</h4>
+                    <span class="tag-level">أهمية: ⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="tag-content">
+                    <p>يستخدم لإدراج الصور في الصفحة. <strong>هام:</strong> هذا الوسم لا يحتاج إلى وسم إغلاق!</p>
+                    <div class="tag-example">
+                        <h5>مثال:</h5>
+                        <pre><code>&lt;img src="logo.png" alt="شعار الموقع" 
+     width="200" height="100"&gt;</code></pre>
+                        <div class="example-result">
+                            <div style="width: 200px; height: 100px; background: linear-gradient(135deg, #667eea, #764ba2); color: white; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+    [شعار الموقع]
+</div>
+                            <p style="font-size: 0.9em; color: #666; margin-top: 5px;">← هذه محاكاة للصورة</p>
+                        </div>
+                    </div>
+                    <div class="tag-attributes">
+                        <h5>الخصائص الأساسية:</h5>
+                        <ul>
+                            <li><code>src="مسار الصورة"</code> - مصدر الصورة (مطلوب)</li>
+                            <li><code>alt="وصف"</code> - نص بديل للصورة (مهم للSEO)</li>
+                            <li><code>width="عدد"</code> - عرض الصورة بالبكسل</li>
+                            <li><code>height="عدد"</code> - ارتفاع الصورة بالبكسل</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- وسم الجدول -->
+            <div class="tag-detail-card">
+                <div class="tag-header">
+                    <h4><code>&lt;table&gt;</code> الجداول</h4>
+                    <span class="tag-level">أهمية: ⭐⭐⭐⭐</span>
+                </div>
+                <div class="tag-content">
+                    <p>يستخدم لإنشاء جداول لعرض البيانات في صفوف وأعمدة.</p>
+                    <div class="tag-example">
+                        <h5>مثال:</h5>
+                        <pre><code>&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th&gt;الاسم&lt;/th&gt;
+        &lt;th&gt;العمر&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;أحمد&lt;/td&gt;
+        &lt;td&gt;25&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+                        <div class="example-result">
+                            <table border="1" style="border-collapse: collapse; width: 100%; max-width: 300px;">
+                                <tr>
+                                    <th style="padding: 10px; background: var(--html-color); color: white;">الاسم</th>
+                                    <th style="padding: 10px; background: var(--html-color); color: white;">العمر</th>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 10px; text-align: center;">أحمد</td>
+                                    <td style="padding: 10px; text-align: center;">25</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tag-attributes">
+                        <h5>وسوم الجدول:</h5>
+                        <ul>
+                            <li><code>&lt;table&gt;</code> - يحيط بالجدول كاملاً</li>
+                            <li><code>&lt;tr&gt;</code> - يمثل صفاً في الجدول</li>
+                            <li><code>&lt;td&gt;</code> - يمثل خلية بيانات</li>
+                            <li><code>&lt;th&gt;</code> - يمثل خلية عناوين</li>
+                            <li><code>&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;</code> - أقسام الجدول</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- وسم القائمة -->
+            <div class="tag-detail-card">
+                <div class="tag-header">
+                    <h4><code>&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;</code> القوائم</h4>
+                    <span class="tag-level">أهمية: ⭐⭐⭐⭐</span>
+                </div>
+                <div class="tag-content">
+                    <p>تستخدم لعرض العناصر في قوائم مرتبة أو غير مرتبة.</p>
+                    <div class="tag-example">
+                        <h5>مثال:</h5>
+                        <pre><code>&lt;ul&gt;
+    &lt;li&gt;عنصر أول&lt;/li&gt;
+    &lt;li&gt;عنصر ثاني&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+    &lt;li&gt;الخطوة الأولى&lt;/li&gt;
+    &lt;li&gt;الخطوة الثانية&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+                        <div class="example-result" style="display: flex; gap: 40px; flex-wrap: wrap;">
+                            <div>
+                                <h6>قائمة غير مرقبة:</h6>
+                                <ul style="padding-right: 20px;">
+                                    <li>عنصر أول</li>
+                                    <li>عنصر ثاني</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h6>قائمة مرقبة:</h6>
+                                <ol style="padding-right: 20px;">
+                                    <li>الخطوة الأولى</li>
+                                    <li>الخطوة الثانية</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- وسوم التنسيق -->
+    <div class="formatting-tags">
+        <h3>🎨 وسوم تنسيق النصوص</h3>
+        <div class="formatting-grid">
+            <div class="formatting-card">
+                <h4><code>&lt;b&gt;</code> أو <code>&lt;strong&gt;</code></h4>
+                <p>يجعل النص <b>عريض</b>. <code>&lt;strong&gt;</code> له أهمية دلالية أكبر.</p>
+                <div class="demo">هذا نص <b>عريض</b></div>
+            </div>
+            
+            <div class="formatting-card">
+                <h4><code>&lt;i&gt;</code> أو <code>&lt;em&gt;</code></h4>
+                <p>يجعل النص <i>مائل</i>. <code>&lt;em&gt;</code> له أهمية دلالية أكبر.</p>
+                <div class="demo">هذا نص <i>مائل</i></div>
+            </div>
+            
+            <div class="formatting-card">
+                <h4><code>&lt;u&gt;</code></h4>
+                <p>يضيف <u>خطاً تحت النص</u>.</p>
+                <div class="demo">هذا نص <u>مسطر</u></div>
+            </div>
+            
+            <div class="formatting-card">
+                <h4><code>&lt;mark&gt;</code></h4>
+                <p>يضيف <mark>تمييز للنص</mark> (كالماركر).</p>
+                <div class="demo">هذا نص <mark>مميز</mark></div>
+            </div>
+            
+            <div class="formatting-card">
+                <h4><code>&lt;small&gt;</code></h4>
+                <p>يجعل النص <small>أصغر حجماً</small>.</p>
+                <div class="demo">هذا نص <small>صغير</small></div>
+            </div>
+            
+            <div class="formatting-card">
+                <h4><code>&lt;br&gt;</code></h4>
+                <p>يقوم <br> بفصل السطور</p>
+                <div class="demo">سطر أول<br>سطر ثاني</div>
+            </div>
+            
+            <div class="formatting-card">
+                <h4><code>&lt;hr&gt;</code></h4>
+                <p>يرسم خطاً أفقيًا</p>
+                <div class="demo">
+                    فوق الخط
+                    <hr style="border: none; border-top: 1px solid #ccc; margin: 10px 0;">
+                    تحت الخط
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+            
+            <!-- أمثلة HTML (2 مثال) -->
+            <div class="examples-container" id="html-examples">
+                <h3 style="text-align: center; margin: 40px 0 20px; color: var(--html-color);">أمثلة عملية على HTML</h3>
+                <!-- المثال 1 -->
+                <div class="example-box">
+                    <div class="example-header">
+                        <h3>📝 مثال 1: هيكل HTML أساسي</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="code-panel">
+<pre><code><span class="tag">&lt;!DOCTYPE html&gt;</span>
+<span class="tag">&lt;html</span> <span class="attribute">lang</span>=<span class="value">"ar"</span><span class="tag">&gt;</span>
+<span class="tag">&lt;head&gt;</span>
+    <span class="tag">&lt;meta</span> <span class="attribute">charset</span>=<span class="value">"UTF-8"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;title&gt;</span>صفحتي الأولى<span class="tag">&lt;/title&gt;</span>
+<span class="tag">&lt;/head&gt;</span>
+<span class="tag">&lt;body&gt;</span>
+    <span class="tag">&lt;h1&gt;</span>مرحباً بالعالم!<span class="tag">&lt;/h1&gt;</span>
+    <span class="tag">&lt;p&gt;</span>هذه هي صفحتي الأولى باستخدام HTML.<span class="tag">&lt;/p&gt;</span>
+<span class="tag">&lt;/body&gt;</span>
+<span class="tag">&lt;/html&gt;</span></code></pre>
+                        </div>
+                        <div class="result-panel">
+                            <div style="text-align: center; width: 100%;">
+                                <h1 style="color: var(--html-color);">مرحباً بالعالم!</h1>
+                                <p>هذه هي صفحتي الأولى باستخدام HTML.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- المثال 2 -->
+                <div class="example-box">
+                    <div class="example-header">
+                        <h3>📊 مثال 2: إنشاء جدول</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="code-panel">
+<pre><code><span class="tag">&lt;table</span> <span class="attribute">border</span>=<span class="value">"1"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;tr&gt;</span>
+        <span class="tag">&lt;th&gt;</span>الاسم<span class="tag">&lt;/th&gt;</span>
+        <span class="tag">&lt;th&gt;</span>العمر<span class="tag">&lt;/th&gt;</span>
+        <span class="tag">&lt;th&gt;</span>المهنة<span class="tag">&lt;/th&gt;</span>
+    <span class="tag">&lt;/tr&gt;</span>
+    <span class="tag">&lt;tr&gt;</span>
+        <span class="tag">&lt;td&gt;</span>أحمد<span class="tag">&lt;/td&gt;</span>
+        <span class="tag">&lt;td&gt;</span>25<span class="tag">&lt;/td&gt;</span>
+        <span class="tag">&lt;td&gt;</span>مبرمج<span class="tag">&lt;/td&gt;</span>
+    <span class="tag">&lt;/tr&gt;</span>
+<span class="tag">&lt;/table&gt;</span></code></pre>
+                        </div>
+                        <div class="result-panel">
+                            <table border="1" style="border-collapse: collapse; width: 100%; max-width: 400px; margin: 0 auto;">
+                                <tr>
+                                    <th style="padding: 10px; background: var(--html-color); color: white;">الاسم</th>
+                                    <th style="padding: 10px; background: var(--html-color); color: white;">العمر</th>
+                                    <th style="padding: 10px; background: var(--html-color); color: white;">المهنة</th>
+                                </tr>
+                                <tr>
+                                    <td style="padding: 10px; text-align: center;">أحمد</td>
+                                    <td style="padding: 10px; text-align: center;">25</td>
+                                    <td style="padding: 10px; text-align: center;">مبرمج</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === القسم 3: CSS === -->
+        <section id="css-section" class="main-section">
+            <div class="section-badge">CSS</div>
+            <div class="section-header">
+                <div class="section-icon">🎨</div>
+                <h2 class="section-title">صفحات الأنماط المتتالية (CSS)</h2>
+            </div>
+            <div class="section-intro">
+                <p>CSS هي التي تعطي الحياة والمظهر الجميل لصفحات الويب. هنا ستتعلم كيفية تنسيق وتجميل عناصر HTML باستخدام الخصائص المختلفة.</p>
+            </div>
+            
+<div class="css-content">
+    <!-- مقدمة CSS -->
+    <div class="css-intro">
+        <div class="intro-card">
+            <h3>🎯 ما هي CSS؟ ولماذا؟</h3>
+            <div class="intro-content">
+                <div class="analogy">
+                    <div class="analogy-item">
+                        <div class="analogy-icon">🏗️</div>
+                        <div class="analogy-text">
+                            <h4>HTML</h4>
+                            <p>الهيكل والعظام<br>مثل جدران المنزل</p>
+                        </div>
+                    </div>
+                    <div class="analogy-arrow">→</div>
+                    <div class="analogy-item">
+                        <div class="analogy-icon">🎨</div>
+                        <div class="analogy-text">
+                            <h4>CSS</h4>
+                            <p>الديكور والألوان<br>مثل الدهان والأثاث</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="benefits">
+                    <h4>مميزات فصل CSS عن HTML:</h4>
+                    <ul>
+                        <li><strong>إعادة استخدام:</strong> نفس التصميم لعدة صفحات</li>
+                        <li><strong>صيانة أسهل:</strong> تغيير التصميم من مكان واحد</li>
+                        <li><strong>تحميل أسرع:</strong> تخزين مؤقت للتصميم (Caching)</li>
+                        <li><strong>تجاوب أفضل:</strong> تصميم مختلف لكل جهاز</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="intro-card">
+            <h3>📍 طرق إضافة CSS</h3>
+            <div class="methods-comparison">
+                <div class="method">
+                    <h4>1. داخل السطر (Inline)</h4>
+                    <div class="method-code">
+                        <pre><code>&lt;p <span class="attribute">style</span>=<span class="value">"color: red; font-size: 20px;"</span>&gt;
+    نص بلون أحمر
+&lt;/p&gt;</code></pre>
+                    </div>
+                    <div class="method-rating">
+                        <span class="rating-bad">❌ سيئة</span>
+                        <ul>
+                            <li>تخلط المحتوى بالتصميم</li>
+                            <li>صعبة الصيانة</li>
+                            <li>لا يمكن إعادة استخدامها</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="method">
+                    <h4>2. داخل الصفحة (Internal)</h4>
+                    <div class="method-code">
+                        <pre><code>&lt;head&gt;
+    &lt;style&gt;
+        p {
+            color: blue;
+            font-size: 18px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;</code></pre>
+                    </div>
+                    <div class="method-rating">
+                        <span class="rating-ok">⚠️ مقبولة</span>
+                        <ul>
+                            <li>للصفحة الواحدة فقط</li>
+                            <li>منظمة أكثر من Inline</li>
+                            <li>سهولة الصيانة نسبياً</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="method">
+                    <h4>3. ملف خارجي (External)</h4>
+                    <div class="method-code">
+                        <pre><code>&lt;head&gt;
+    &lt;link <span class="attribute">rel</span>=<span class="value">"stylesheet"</span> 
+          <span class="attribute">href</span>=<span class="value">"style.css"</span>&gt;
+&lt;/head&gt;</code></pre>
+                        <div class="file-structure">
+                            <div>📁 موقعي/</div>
+                            <div style="margin-right: 20px;">├── 📄 index.html</div>
+                            <div style="margin-right: 20px;">└── 📄 style.css</div>
+                        </div>
+                    </div>
+                    <div class="method-rating">
+                        <span class="rating-good">✅ الأفضل</span>
+                        <ul>
+                            <li>تصميم موحد لجميع الصفحات</li>
+                            <li>صيانة وتعديل سهل</li>
+                            <li>تحميل أسرع للموقع</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- تركيب CSS -->
+    <div class="css-syntax-section">
+        <h3>📝 تركيب CSS (Syntax)</h3>
+        
+        <div class="syntax-explanation">
+            <div class="syntax-visual">
+                <div class="syntax-block">
+                    <div class="syntax-part selector">
+                        <span class="part-label">Selector (المحدد)</span>
+                        <span class="part-example">h1</span>
+                    </div>
+                    <div class="syntax-part declaration-block">
+                        <div class="syntax-part declaration">
+                            <span class="part-label">Declaration (التصريح)</span>
+                            <div class="property-value">
+                                <span class="syntax-part property">
+                                    <span class="part-label">Property (الخاصية)</span>
+                                    <span class="part-example">color</span>
+                                </span>
+                                <span class="syntax-separator">:</span>
+                                <span class="syntax-part value">
+                                    <span class="part-label">Value (القيمة)</span>
+                                    <span class="part-example">blue</span>
+                                </span>
+                                <span class="syntax-separator">;</span>
+                            </div>
+                        </div>
+                        <div class="syntax-part declaration">
+                            <div class="property-value">
+                                <span class="syntax-part property">
+                                    <span class="part-example">font-size</span>
+                                </span>
+                                <span class="syntax-separator">:</span>
+                                <span class="syntax-part value">
+                                    <span class="part-example">24px</span>
+                                </span>
+                                <span class="syntax-separator">;</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="syntax-result">
+                    <h4>النتيجة:</h4>
+                    <h1 style="color: blue; font-size: 24px; text-align: center; margin: 20px 0;">عنوان أزرق كبير</h1>
+                </div>
+            </div>
+            
+            <div class="syntax-rules">
+                <h4>قواعد كتابة CSS:</h4>
+                <ul>
+                    <li>كل قاعدة تنتهي بفاصلة منقوطة <code>;</code></li>
+                    <li>يمكن كتابة القاعدة على عدة أسطر</li>
+                    <li>المسافات والأسطر الجديدة غير مهمة (لكنها تساعد في التنظيم)</li>
+                    <li>التعليقات تكتب بين <code>/* */</code></li>
+                </ul>
+                <pre class="example-code"><code><span class="comment">/* هذا تعليق في CSS */</span>
+<span class="comment">/* يمكن أن يكون على عدة أسطر */</span>
+
+<span class="selector">h1</span> {
+    <span class="property">color</span>: <span class="value">red</span>;      <span class="comment">// أحمر</span>
+    <span class="property">font-size</span>: <span class="value">2em</span>;   <span class="comment">// حجم مضاعف</span>
+    <span class="property">text-align</span>: <span class="value">center</span>; <span class="comment">// توسيط</span>
+}</code></pre>
+            </div>
+        </div>
+    </div>
+
+    <!-- المحددات (Selectors) -->
+    <div class="selectors-section">
+        <h3>🎯 المحددات (Selectors)</h3>
+        <p class="section-description">تستخدم لتحديد العناصر التي نريد تنسيقها</p>
+        
+        <div class="selectors-grid">
+            <!-- المحدد العام -->
+            <div class="selector-card universal">
+                <div class="selector-header">
+                    <h4>1. المحدد العام *</h4>
+                    <span class="selector-priority">الأولوية: 0000</span>
+                </div>
+                <div class="selector-content">
+                    <p>يطبق على <strong>جميع</strong> عناصر الصفحة</p>
+                    <div class="selector-example">
+                        <pre><code><span class="selector">*</span> {
+    <span class="property">margin</span>: <span class="value">0</span>;
+    <span class="property">padding</span>: <span class="value">0</span>;
+}</code></pre>
+                    </div>
+                    <div class="selector-usage">
+                        <strong>متى تستخدم:</strong> إعادة ضبط الإعدادات الافتراضية
+                    </div>
+                </div>
+            </div>
+            
+            <!-- محدد العنصر -->
+            <div class="selector-card element">
+                <div class="selector-header">
+                    <h4>2. محدد العنصر</h4>
+                    <span class="selector-priority">الأولوية: 0001</span>
+                </div>
+                <div class="selector-content">
+                    <p>يطبق على <strong>جميع</strong> عناصر من نوع معين</p>
+                    <div class="selector-example">
+                        <pre><code><span class="selector">p</span> {
+    <span class="property">color</span>: <span class="value">#333</span>;
+    <span class="property">line-height</span>: <span class="value">1.6</span>;
+}</code></pre>
+                    </div>
+                    <div class="selector-demo">
+                        <p style="color: #333; line-height: 1.6; margin: 10px 0;">هذا فقرة تلقائياً بهذا التنسيق</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- محدد الفئة -->
+            <div class="selector-card class">
+                <div class="selector-header">
+                    <h4>3. محدد الفئة .</h4>
+                    <span class="selector-priority">الأولوية: 0010</span>
+                </div>
+                <div class="selector-content">
+                    <p>يطبق على العناصر التي لها <code>class="اسم"</code></p>
+                    <div class="selector-example">
+                        <pre><code><span class="comment">/* CSS */</span>
+<span class="selector">.important</span> {
+    <span class="property">font-weight</span>: <span class="value">bold</span>;
+    <span class="property">color</span>: <span class="value">red</span>;
+}
+
+<span class="comment">/* HTML */</span>
+&lt;p <span class="attribute">class</span>=<span class="value">"important"</span>&gt;
+    نص مهم
+&lt;/p&gt;</code></pre>
+                    </div>
+                    <div class="selector-notes">
+                        <strong>ملاحظات:</strong>
+                        <ul>
+                            <li>يبدأ بنقطة <code>.</code></li>
+                            <li>يمكن استخدامه مع عدة عناصر</li>
+                            <li>العنصر يمكن أن يكون له أكثر من فئة</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- محدد المعرف -->
+            <div class="selector-card id">
+                <div class="selector-header">
+                    <h4>4. محدد المعرف #</h4>
+                    <span class="selector-priority">الأولوية: 0100</span>
+                </div>
+                <div class="selector-content">
+                    <p>يطبق على العنصر الذي له <code>id="اسم"</code></p>
+                    <div class="selector-example">
+                        <pre><code><span class="comment">/* CSS */</span>
+<span class="selector">#header</span> {
+    <span class="property">background</span>: <span class="value">#1565C0</span>;
+    <span class="property">color</span>: <span class="value">white</span>;
+}
+
+<span class="comment">/* HTML */</span>
+&lt;div <span class="attribute">id</span>=<span class="value">"header"</span>&gt;
+    رأس الصفحة
+&lt;/div&gt;</code></pre>
+                    </div>
+                    <div class="selector-notes">
+                        <strong>قواعد:</strong>
+                        <ul>
+                            <li>يبدأ بعلامة #</li>
+                            <li>يجب أن يكون <strong>فريداً</strong> في الصفحة</li>
+                            <li>لا يمكن تكراره على عدة عناصر</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- محددات متقدمة -->
+            <div class="selector-card advanced">
+                <div class="selector-header">
+                    <h4>5. محددات متقدمة</h4>
+                    <span class="selector-priority">مختلف</span>
+                </div>
+                <div class="selector-content">
+                    <div class="advanced-selectors">
+                        <div class="advanced-selector">
+                            <h5>المجموعة</h5>
+                            <pre><code><span class="selector">h1, h2, h3</span> {
+    <span class="property">color</span>: <span class="value">navy</span>;
+}</code></pre>
+                            <p>يطبق على h1 و h2 و h3 معاً</p>
+                        </div>
+                        
+                        <div class="advanced-selector">
+                            <h5>السليل (Descendant)</h5>
+                            <pre><code><span class="selector">div p</span> {
+    <span class="property">color</span>: <span class="value">gray</span>;
+}</code></pre>
+                            <p>كل &lt;p&gt; داخل &lt;div&gt; (مباشر أو غير مباشر)</p>
+                        </div>
+                        
+                        <div class="advanced-selector">
+                            <h5>الابن المباشر (Child)</h5>
+                            <pre><code><span class="selector">ul > li</span> {
+    <span class="property">list-style</span>: <span class="value">none</span>;
+}</code></pre>
+                            <p>فقط &lt;li&gt; الأطفال المباشرين لـ &lt;ul&gt;</p>
+                        </div>
+                        
+                        <div class="advanced-selector">
+                            <h5>الأخ المجاور (Adjacent)</h5>
+                            <pre><code><span class="selector">h2 + p</span> {
+    <span class="property">margin-top</span>: <span class="value">0</span>;
+}</code></pre>
+                            <p>الـ &lt;p&gt; الذي يلي &lt;h2&gt; مباشرة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- الفئات الزائفة -->
+            <div class="selector-card pseudo">
+                <div class="selector-header">
+                    <h4>6. الفئات الزائفة (Pseudo-classes)</h4>
+                    <span class="selector-priority">مختلف</span>
+                </div>
+                <div class="selector-content">
+                    <div class="pseudo-classes">
+                        <div class="pseudo-class">
+                            <h5>:hover (عند المرور)</h5>
+                            <pre><code><span class="selector">a:hover</span> {
+    <span class="property">color</span>: <span class="value">red</span>;
+}</code></pre>
+                            <div class="demo-link">
+                                <a href="#" style="color: blue; text-decoration: none; padding: 5px 10px; border: 1px solid blue; border-radius: 3px;"
+                                   onmouseover="this.style.color='red'; this.style.backgroundColor='#ffebee'"
+                                   onmouseout="this.style.color='blue'; this.style.backgroundColor='transparent'">
+                                    مرر فوقي
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="pseudo-class">
+                            <h5>:focus (عند التركيز)</h5>
+                            <pre><code><span class="selector">input:focus</span> {
+    <span class="property">border-color</span>: <span class="value">blue</span>;
+}</code></pre>
+                            <input type="text" placeholder="اضغط هنا" 
+                                   style="padding: 5px; border: 1px solid #ccc; border-radius: 3px;"
+                                   onfocus="this.style.borderColor='blue'; this.style.boxShadow='0 0 5px rgba(0,0,255,0.3)'"
+                                   onblur="this.style.borderColor='#ccc'; this.style.boxShadow='none'">
+                        </div>
+                        
+                        <div class="pseudo-class">
+                            <h5>:nth-child (الطفل رقم)</h5>
+                            <pre><code><span class="selector">tr:nth-child(even)</span> {
+    <span class="property">background</span>: <span class="value">#f2f2f2</span>;
+}</code></pre>
+                            <div class="demo-table">
+                                <div style="background: #f2f2f2; padding: 5px;">صف زوجي</div>
+                                <div style="padding: 5px;">صف فردي</div>
+                                <div style="background: #f2f2f2; padding: 5px;">صف زوجي</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pseudo-classes-links">
+                        <h5>فئات الروابط (يجب بهذا الترتيب):</h5>
+                        <ol>
+                            <li><code>a:link</code> - رابط لم يزار</li>
+                            <li><code>a:visited</code> - رابط مزار</li>
+                            <li><code>a:hover</code> - عند المرور</li>
+                            <li><code>a:active</code> - عند النقر</li>
+                        </ol>
+                        <p class="important-note">⚠️ <strong>الترتيب مهم!</strong> LVHA (LoVe HAte)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- خواص CSS الأساسية -->
+    <div class="properties-section">
+        <h3>🎨 خواص CSS الأساسية</h3>
+        
+        <!-- الألوان -->
+        <div class="property-category">
+            <h4 class="category-title">🌈 الألوان</h4>
+            <div class="property-grid">
+                <div class="property-card">
+                    <h5>color (لون النص)</h5>
+                    <div class="property-examples">
+                        <pre><code><span class="selector">p</span> {
+    <span class="property">color</span>: <span class="value">red</span>;
+    <span class="comment">/* أو */</span>
+    <span class="property">color</span>: <span class="value">#ff0000</span>;
+    <span class="comment">/* أو */</span>
+    <span class="property">color</span>: <span class="value">rgb(255, 0, 0)</span>;
+}</code></pre>
+                    </div>
+                    <div class="property-demo">
+                        <p style="color: red; padding: 10px; background: #f5f5f5; border-radius: 5px;">نص أحمر اللون</p>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h5>background-color (لون الخلفية)</h5>
+                    <div class="property-examples">
+                        <pre><code><span class="selector">.header</span> {
+    <span class="property">background-color</span>: <span class="value">#1565C0</span>;
+}</code></pre>
+                    </div>
+                    <div class="property-demo">
+                        <div style="background-color: #1565C0; color: white; padding: 10px; border-radius: 5px; text-align: center;">
+                            خلفية زرقاء
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- الخطوط -->
+        <div class="property-category">
+            <h4 class="category-title">✍️ الخطوط والنصوص</h4>
+            <div class="property-grid">
+                <div class="property-card">
+                    <h5>font-family (نوع الخط)</h5>
+                    <div class="property-examples">
+                        <pre><code><span class="selector">body</span> {
+    <span class="property">font-family</span>: <span class="value">"Arial", "Helvetica", sans-serif</span>;
+}</code></pre>
+                    </div>
+                    <div class="property-notes">
+                        <p><strong>قاعدة:</strong> اذكر عدة بدائل، وانتهي بعائلة عامة</p>
+                        <ul>
+                            <li><strong>serif:</strong> خطوط ذات زوائد (Times New Roman)</li>
+                            <li><strong>sans-serif:</strong> خطوط بدون زوائد (Arial)</li>
+                            <li><strong>monospace:</strong> خطوط ثابتة العرض (Courier)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h5>font-size (حجم الخط)</h5>
+                    <div class="property-examples">
+                        <pre><code><span class="selector">h1</span> {
+    <span class="property">font-size</span>: <span class="value">2em</span>;   <span class="comment">/* ضعف الحجم */</span>
+}
+<span class="selector">p</span> {
+    <span class="property">font-size</span>: <span class="value">16px</span>;  <span class="comment">/* بكسل */</span>
+}
+<span class="selector">small</span> {
+    <span class="property">font-size</span>: <span class="value">80%</span>;   <span class="comment">/* نسبة مئوية */</span>
+}</code></pre>
+                    </div>
+                    <div class="property-demo">
+                        <div style="font-size: 2em; margin: 10px 0;">حجم 2em</div>
+                        <div style="font-size: 16px; margin: 10px 0;">حجم 16px</div>
+                        <div style="font-size: 80%; margin: 10px 0;">حجم 80%</div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h5>font-weight (سماكة الخط)</h5>
+                    <div class="property-examples">
+                        <pre><code><span class="selector">.bold</span> {
+    <span class="property">font-weight</span>: <span class="value">bold</span>;
+}
+<span class="selector">.light</span> {
+    <span class="property">font-weight</span>: <span class="value">300</span>; <span class="comment">/* 100-900 */</span>
+}</code></pre>
+                    </div>
+                    <div class="property-demo">
+                        <div style="font-weight: normal; margin: 5px 0;">وزن عادي (normal)</div>
+                        <div style="font-weight: bold; margin: 5px 0;">وزن غامق (bold)</div>
+                        <div style="font-weight: 300; margin: 5px 0;">وزن خفيف (300)</div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h5>text-align (محاذاة النص)</h5>
+                    <div class="property-examples">
+                        <pre><code><span class="selector">.center</span> {
+    <span class="property">text-align</span>: <span class="value">center</span>;
+}
+<span class="selector">.right</span> {
+    <span class="property">text-align</span>: <span class="value">right</span>;
+}</code></pre>
+                    </div>
+                    <div class="property-demo">
+                        <div style="text-align: right; background: #f5f5f5; padding: 10px; margin: 5px 0; border-radius: 5px;">
+                            محاذاة لليمين
+                        </div>
+                        <div style="text-align: center; background: #f5f5f5; padding: 10px; margin: 5px 0; border-radius: 5px;">
+                            محاذاة للوسط
+                        </div>
+                        <div style="text-align: left; background: #f5f5f5; padding: 10px; margin: 5px 0; border-radius: 5px;">
+                            محاذاة لليسار
+                        </div>
+                        <div style="text-align: justify; background: #f5f5f5; padding: 10px; margin: 5px 0; border-radius: 5px;">
+                            هذا نص بمحاذاة كاملة على الجانبين. النص يملأ السطر كاملاً.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- الحدود والخلفيات -->
+        <div class="property-category">
+            <h4 class="category-title">🖼️ الحدود والخلفيات</h4>
+            <div class="property-grid">
+                <div class="property-card">
+                    <h5>border (الحدود)</h5>
+                    <div class="property-examples">
+                        <pre><code><span class="comment">/* الطريقة المطولة */</span>
+<span class="selector">.box</span> {
+    <span class="property">border-width</span>: <span class="value">2px</span>;
+    <span class="property">border-style</span>: <span class="value">solid</span>;
+    <span class="property">border-color</span>: <span class="value">#1565C0</span>;
+}
+
+<span class="comment">/* الطريقة المختصرة */</span>
+<span class="selector">.box</span> {
+    <span class="property">border</span>: <span class="value">2px solid #1565C0</span>;
+}</code></pre>
+                    </div>
+                    <div class="property-notes">
+                        <p><strong>أنواع الحدود:</strong></p>
+                        <div class="border-types">
+                            <div style="border: 2px solid #1565C0; padding: 5px; margin: 5px 0;">solid (متصل)</div>
+                            <div style="border: 2px dashed #1565C0; padding: 5px; margin: 5px 0;">dashed (متقطع)</div>
+                            <div style="border: 2px dotted #1565C0; padding: 5px; margin: 5px 0;">dotted (منقط)</div>
+                            <div style="border: 2px double #1565C0; padding: 5px; margin: 5px 0;">double (مزدوج)</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h5>border-radius (زوايا دائرية)</h5>
+                    <div class="property-examples">
+                        <pre><code><span class="selector">.rounded</span> {
+    <span class="property">border-radius</span>: <span class="value">10px</span>;
+}
+<span class="selector">.circle</span> {
+    <span class="property">border-radius</span>: <span class="value">50%</span>;
+}</code></pre>
+                    </div>
+                    <div class="property-demo">
+                        <div style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap;">
+                            <div style="width: 100px; height: 50px; background: #1565C0; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white;">
+                                radius: 10px
+                            </div>
+                            <div style="width: 80px; height: 80px; background: #E65100; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                                دائرة
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="property-card">
+                    <h5>background (خلفية متقدمة)</h5>
+                    <div class="property-examples">
+                        <pre><code><span class="comment">/* صورة خلفية */</span>
+<span class="selector">.hero</span> {
+    <span class="property">background-image</span>: <span class="value">url("bg.jpg")</span>;
+    <span class="property">background-repeat</span>: <span class="value">no-repeat</span>;
+    <span class="property">background-size</span>: <span class="value">cover</span>;
+}
+
+<span class="comment">/* تدرج لوني */</span>
+<span class="selector">.gradient</span> {
+    <span class="property">background</span>: <span class="value">linear-gradient(45deg, #667eea, #764ba2)</span>;
+}</code></pre>
+                    </div>
+                    <div class="property-demo">
+                        <div style="width: 100%; height: 100px; background: linear-gradient(45deg, #667eea, #764ba2); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">
+                            خلفية بتدرج لوني
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- المسافات -->
+        <div class="property-category">
+            <h4 class="category-title">📏 المسافات والهوامش</h4>
+            <div class="box-model">
+                <div class="box-model-visual">
+                    <div class="box-model-container">
+                        <div class="margin">Margin (الهامش الخارجي)</div>
+                        <div class="border">Border (الحدود)</div>
+                        <div class="padding">Padding (الحشو الداخلي)</div>
+                        <div class="content">Content (المحتوى)</div>
+                    </div>
+                </div>
+                
+                <div class="box-model-code">
+                    <pre><code><span class="selector">.box</span> {
+    <span class="comment">/* Margin: خارج العنصر */</span>
+    <span class="property">margin</span>: <span class="value">20px</span>;
+    
+    <span class="comment">/* Padding: داخل العنصر */</span>
+    <span class="property">padding</span>: <span class="value">15px</span>;
+    
+    <span class="comment">/* Border: بينهما */</span>
+    <span class="property">border</span>: <span class="value">2px solid black</span>;
+}</code></pre>
+                    
+                    <div class="directions">
+                        <h5>الاتجاهات:</h5>
+                        <pre><code><span class="comment">/* جميع الجوانب */</span>
+<span class="property">margin</span>: <span class="value">10px</span>;
+
+<span class="comment">/* أعلى/أسفل | يمين/يسار */</span>
+<span class="property">margin</span>: <span class="value">10px 20px</span>;
+
+<span class="comment">/* أعلى | يمين/يسار | أسفل */</span>
+<span class="property">margin</span>: <span class="value">10px 20px 15px</span>;
+
+<span class="comment">/* أعلى | يمين | أسفل | يسار */</span>
+<span class="property">margin</span>: <span class="value">10px 20px 15px 5px</span>;</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- نظام الأولوية -->
+    <div class="priority-section">
+        <h3>🏆 نظام الأولوية في CSS</h3>
+        
+        <div class="priority-explanation">
+            <div class="priority-rules">
+                <h4>قواعد الأولوية:</h4>
+                <ol class="priority-list">
+                    <li>
+                        <strong>!important</strong>
+                        <span class="priority-score">الأقوى (10000)</span>
+                        <pre><code><span class="property">color</span>: <span class="value">red !important</span>;</code></pre>
+                    </li>
+                    <li>
+                        <strong>Inline Style</strong>
+                        <span class="priority-score">1000</span>
+                        <code>&lt;p style="color:blue"&gt;</code>
+                    </li>
+                    <li>
+                        <strong>ID Selector</strong>
+                        <span class="priority-score">0100</span>
+                        <code>#header { }</code>
+                    </li>
+                    <li>
+                        <strong>Class Selector</strong>
+                        <span class="priority-score">0010</span>
+                        <code>.menu { }</code>
+                    </li>
+                    <li>
+                        <strong>Element Selector</strong>
+                        <span class="priority-score">0001</span>
+                        <code>p { }</code>
+                    </li>
+                    <li>
+                        <strong>Universal Selector</strong>
+                        <span class="priority-score">0000</span>
+                        <code>* { }</code>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="priority-example">
+                <h4>مثال تطبيقي:</h4>
+                <div class="example-code">
+                    <pre><code><span class="comment">/* CSS */</span>
+<span class="selector">p</span> { <span class="property">color</span>: <span class="value">black</span>; }       <span class="comment">/* 0001 */</span>
+<span class="selector">.text</span> { <span class="property">color</span>: <span class="value">blue</span>; }     <span class="comment">/* 0010 */</span>
+<span class="selector">#special</span> { <span class="property">color</span>: <span class="value">green</span>; }  <span class="comment">/* 0100 */</span>
+
+<span class="comment">/* HTML */</span>
+&lt;p <span class="attribute">id</span>=<span class="value">"special"</span> <span class="attribute">class</span>=<span class="value">"text"</span> 
+   <span class="attribute">style</span>=<span class="value">"color: red"</span>&gt;
+    ما لوني؟
+&lt;/p&gt;</code></pre>
+                </div>
+                <div class="example-result">
+                    <div class="result-box">
+                        <p style="color: red; padding: 10px; background: #f5f5f5; border-radius: 5px; font-weight: bold;">
+                            اللون: أحمر ← لأن Inline Style (1000) أقوى من كل شيء
+                        </p>
+                        <p><strong>ترتيب الأولوية:</strong></p>
+                        <p>1. Inline Style (1000) <span style="color: red;">✓ الفائز</span><br>
+                           2. ID Selector (0100)<br>
+                           3. Class Selector (0010)<br>
+                           4. Element Selector (0001)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="priority-calc">
+            <h4>حساب الأولوية (Specificity):</h4>
+            <table class="specificity-table">
+                <thead>
+                    <tr>
+                        <th>المحدد</th>
+                        <th>Inline / !important</th>
+                        <th>IDs</th>
+                        <th>Classes</th>
+                        <th>Elements</th>
+                        <th>النتيجة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>p { }</code></td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>1</td>
+                        <td><strong>0001</strong></td>
+                    </tr>
+                    <tr>
+                        <td><code>.menu { }</code></td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>1</td>
+                        <td>0</td>
+                        <td><strong>0010</strong></td>
+                    </tr>
+                    <tr>
+                        <td><code>p.menu { }</code></td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>1</td>
+                        <td>1</td>
+                        <td><strong>0011</strong></td>
+                    </tr>
+                    <tr>
+                        <td><code>#header { }</code></td>
+                        <td>0</td>
+                        <td>1</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td><strong>0100</strong></td>
+                    </tr>
+                    <tr>
+                        <td><code>div#header p.menu { }</code></td>
+                        <td>0</td>
+                        <td>1</td>
+                        <td>1</td>
+                        <td>2</td>
+                        <td><strong>0112</strong></td>
+                    </tr>
+                    <tr>
+                        <td><code>style="color:red"</code></td>
+                        <td>1</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td><strong>1000</strong></td>
+                    </tr>
+                    <tr>
+                        <td><code>color: red !important</code></td>
+                        <td>1</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td><strong>1000</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="important-note-box">
+                <h5>⚠️ تحذير حول !important:</h5>
+                <p>استخدام <code>!important</code> يعتبر <strong>ممارسة سيئة</strong> في معظم الحالات لأنه:</p>
+                <ul>
+                    <li>يجعل تصحيح الأخطاء صعباً</li>
+                    <li>يكسر نظام الأولوية الطبيعي</li>
+                    <li>يؤدي إلى حرب !importants</li>
+                </ul>
+                <p><strong>استخدمه فقط:</strong> عند تجاوز أنماط من مكتبات خارجية لا يمكنك تعديلها.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- الميراث -->
+    <div class="inheritance-section">
+        <h3>👨‍👦 الميراث في CSS (Inheritance)</h3>
+        
+        <div class="inheritance-explanation">
+            <div class="inheritance-concept">
+                <h4>ما هو الميراث؟</h4>
+                <p>بعض خصائص CSS تنتقل <strong>تلقائياً</strong> من العنصر الأب إلى العناصر الأبناء.</p>
+                
+                <div class="family-tree">
+                    <div class="ancestor">
+                        <div class="element">body { color: blue; }</div>
+                        <div class="arrow">↓ يرث</div>
+                        <div class="parent">
+                            <div class="element">div { font-family: Arial; }</div>
+                            <div class="arrow">↓ يرث</div>
+                            <div class="child">
+                                <div class="element">p { font-size: 16px; }</div>
+                                <div class="children">
+                                    <div class="element">span { } ← يرث كل شيء</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="inheritance-examples">
+                <h4>خصائص موروثة vs غير موروثة:</h4>
+                
+                <div class="inherited-properties">
+                    <h5>✅ خصائص <strong>موروثة</strong>:</h5>
+                    <ul>
+                        <li><code>color</code> (لون النص)</li>
+                        <li><code>font-family</code> (نوع الخط)</li>
+                        <li><code>font-size</code> (حجم الخط)</li>
+                        <li><code>font-weight</code> (سماكة الخط)</li>
+                        <li><code>text-align</code> (محاذاة النص)</li>
+                        <li><code>line-height</code> (ارتفاع السطر)</li>
+                    </ul>
+                    <div class="example">
+                        <pre><code><span class="selector">body</span> {
+    <span class="property">color</span>: <span class="value">blue</span>;
+    <span class="property">font-family</span>: <span class="value">Arial</span>;
+}
+
+<span class="comment">/* كل العناصر داخل body ترث اللون والخط */</span></code></pre>
+                    </div>
+                </div>
+                
+                <div class="non-inherited-properties">
+                    <h5>❌ خصائص <strong>غير موروثة</strong>:</h5>
+                    <ul>
+                        <li><code>background-color</code> (لون الخلفية)</li>
+                        <li><code>border</code> (الحدود)</li>
+                        <li><code>margin</code> (الهامش)</li>
+                        <li><code>padding</code> (الحشو)</li>
+                        <li><code>width</code> و <code>height</code> (الأبعاد)</li>
+                        <li><code>display</code> (طريقة العرض)</li>
+                    </ul>
+                    <div class="example">
+                        <pre><code><span class="selector">div</span> {
+    <span class="property">background-color</span>: <span class="value">yellow</span>;
+    <span class="property">border</span>: <span class="value">1px solid black</span>;
+}
+
+<span class="comment">/* العناصر داخل div لا ترث الخلفية والحدود */</span></code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="inheritance-control">
+            <h4>التحكم في الميراث:</h4>
+            <div class="control-methods">
+                <div class="control-method">
+                    <h5>1. inherit (إرث من الأب)</h5>
+                    <pre><code><span class="selector">.child</span> {
+    <span class="property">color</span>: <span class="value">inherit</span>; <span class="comment">/* يرث من الأب */</span>
+}</code></pre>
+                </div>
+                
+                <div class="control-method">
+                    <h5>2. initial (القيمة الافتراضية)</h5>
+                    <pre><code><span class="selector">.reset</span> {
+    <span class="property">color</span>: <span class="value">initial</span>; <span class="comment">/* يرجع للقيمة الافتراضية */</span>
+}</code></pre>
+                </div>
+                
+                <div class="control-method">
+                    <h5>3. unset (إلغاء التوريث)</h5>
+                    <pre><code><span class="selector">.clean</span> {
+    <span class="property">all</span>: <span class="value">unset</span>; <span class="comment">/* إعادة ضبط كاملة */</span>
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            
+            <!-- أمثلة CSS (3 أمثلة) -->
+            <div class="examples-container" id="css-examples">
+                <h3 style="text-align: center; margin: 40px 0 20px; color: var(--css-color);">أمثلة عملية على CSS</h3>
+                <!-- المثال 1 -->
+                <div class="example-box">
+                    <div class="example-header">
+                        <h3>🎨 مثال 1: تنسيق النصوص</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="code-panel">
+<pre><code><span class="selector">.styled-text</span> {
+    <span class="property">font-family</span>: <span class="value">'Arial', sans-serif</span>;
+    <span class="property">font-size</span>: <span class="value">20px</span>;
+    <span class="property">color</span>: <span class="value">#1565C0</span>;
+    <span class="property">text-align</span>: <span class="value">center</span>;
+    <span class="property">padding</span>: <span class="value">20px</span>;
+    <span class="property">background-color</span>: <span class="value">#E3F2FD</span>;
+    <span class="property">border-radius</span>: <span class="value">10px</span>;
+}</code></pre>
+                        </div>
+                        <div class="result-panel">
+                            <div class="styled-text" style="font-family: 'Arial', sans-serif; font-size: 20px; color: #1565C0; text-align: center; padding: 20px; background-color: #E3F2FD; border-radius: 10px; width: 100%;">
+                                هذا النص تم تنسيقه باستخدام CSS
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- المثال 2 -->
+                <div class="example-box">
+                    <div class="example-header">
+                        <h3>📦 مثال 2: تصميم صندوق</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="code-panel">
+<pre><code><span class="selector">.fancy-box</span> {
+    <span class="property">width</span>: <span class="value">250px</span>;
+    <span class="property">height</span>: <span class="value">150px</span>;
+    <span class="property">background</span>: <span class="value">linear-gradient(135deg, #667eea, #764ba2)</span>;
+    <span class="property">color</span>: <span class="value">white</span>;
+    <span class="property">display</span>: <span class="value">flex</span>;
+    <span class="property">align-items</span>: <span class="value">center</span>;
+    <span class="property">justify-content</span>: <span class="value">center</span>;
+    <span class="property">border-radius</span>: <span class="value">20px</span>;
+    <span class="property">box-shadow</span>: <span class="value">0 10px 20px rgba(0,0,0,0.2)</span>;
+    <span class="property">transition</span>: <span class="value">all 0.3s ease</span>;
+}</code></pre>
+                        </div>
+                        <div class="result-panel">
+                            <div class="fancy-box" style="width: 250px; height: 150px; background: linear-gradient(135deg, #667eea, #764ba2); color: white; display: flex; align-items: center; justify-content: center; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); transition: all 0.3s ease; margin: 0 auto;">
+                                صندوق بتصميم جميل
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- المثال 3 -->
+                <div class="example-box">
+                    <div class="example-header">
+                        <h3>🔄 مثال 3: تأثيرات التفاعل</h3>
+                    </div>
+                    <div class="example-content">
+                        <div class="code-panel">
+<pre><code><span class="selector">.hover-button</span> {
+    <span class="property">padding</span>: <span class="value">12px 24px</span>;
+    <span class="property">background-color</span>: <span class="value">#4CAF50</span>;
+    <span class="property">color</span>: <span class="value">white</span>;
+    <span class="property">border</span>: <span class="value">none</span>;
+    <span class="property">border-radius</span>: <span class="value">5px</span>;
+    <span class="property">cursor</span>: <span class="value">pointer</span>;
+    <span class="property">transition</span>: <span class="value">all 0.3s</span>;
+}
+
+<span class="selector">.hover-button:hover</span> {
+    <span class="property">background-color</span>: <span class="value">#45a049</span>;
+    <span class="property">transform</span>: <span class="value">translateY(-3px)</span>;
+    <span class="property">box-shadow</span>: <span class="value">0 5px 15px rgba(0,0,0,0.3)</span>;
+}</code></pre>
+                        </div>
+                        <div class="result-panel">
+                            <button class="hover-button" style="padding: 12px 24px; background-color: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer; transition: all 0.3s; font-size: 16px;" 
+                                    onmouseover="this.style.backgroundColor='#45a049'; this.style.transform='translateY(-3px)'; this.style.boxShadow='0 5px 15px rgba(0,0,0,0.3)'"
+                                    onmouseout="this.style.backgroundColor='#4CAF50'; this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                                مرر فوقني!
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- ================= CSS QUICK REFERENCE ================= -->
+<div class="css-quick-reference">
+
+  <h2>CSS — Quick Reference</h2>
+
+  <!-- 1. Selectors & Basics -->
+  <section>
+    <h3>Basics & Selectors</h3>
+
+    <pre><code>/* selector */
+p { color: red; }
+
+/* class */
+.box { padding: 10px; }
+
+/* id */
+#main { width: 100%; }
+
+/* inheritance */
+body { font-family: Arial; }</code></pre>
+  </section>
+
+  <!-- 2. Units -->
+  <section>
+    <h3>Units</h3>
+
+    <pre><code>width: 300px;
+width: 50%;
+font-size: 1.2em;
+font-size: 1.2rem;
+height: 100vh;
+width: 100vw;
+max-width: 60ch;</code></pre>
+  </section>
+
+  <!-- 3. Typography -->
+  <section>
+    <h3>Typography</h3>
+
+    <pre><code>font-family: Arial, sans-serif;
+font-size: 1rem;
+line-height: 1.6;
+text-align: left | center | right | justify;</code></pre>
+  </section>
+
+  <!-- 4. Box Model -->
+  <section>
+    <h3>Box Model</h3>
+
+    <pre><code>width: 200px;
+padding: 20px;
+border: 2px solid black;
+margin: 30px;
+
+box-sizing: border-box;</code></pre>
+  </section>
+
+  <!-- 5. Display -->
+  <section>
+    <h3>Display</h3>
+
+    <pre><code>display: block;
+display: inline;
+display: inline-block;
+display: none;</code></pre>
+  </section>
+
+  <!-- 6. Overflow -->
+  <section>
+    <h3>Overflow</h3>
+
+    <pre><code>overflow: visible;
+overflow: hidden;
+overflow: scroll;
+overflow: auto;</code></pre>
+  </section>
+
+  <!-- 7. Flexbox -->
+  <section>
+    <h3>Flexbox</h3>
+
+    <pre><code>display: flex;
+
+flex-direction: row | column;
+flex-wrap: nowrap | wrap;
+
+justify-content: flex-start | center | flex-end
+                 | space-between | space-around | space-evenly;
+
+align-items: stretch | center | flex-start | flex-end | baseline;
+align-content: stretch | center | space-between;
+
+gap: 20px;</code></pre>
+
+    <pre><code>/* items */
+flex: 1;
+flex: 1 0 200px;
+align-self: center;</code></pre>
+  </section>
+
+  <!-- 8. Position -->
+  <section>
+    <h3>Position</h3>
+
+    <pre><code>position: static;
+position: relative;
+position: absolute;
+position: fixed;
+position: sticky;
+
+top: 0;
+left: 0;</code></pre>
+  </section>
+
+  <!-- 9. Z-Index -->
+  <section>
+    <h3>Z-Index</h3>
+
+    <pre><code>position: relative;
+z-index: 10;</code></pre>
+  </section>
+
+  <!-- 10. Priority -->
+  <section>
+    <h3>Priority</h3>
+
+    <pre><code>color: red !important;</code></pre>
+  </section>
+
+  <!-- 11. Layout Choice -->
+  <section>
+    <h3>Layout Choice</h3>
+
+    <pre><code>/* Flexbox: one direction */
+/* Grid: two dimensions */</code></pre>
+  </section>
+
+</div>
+<!-- ================= END ================= -->
+
+        <!-- === القسم 4: التمارين === -->
+        <section id="exercises-section" class="main-section">
+            <div class="section-badge">التمارين</div>
+            <div class="section-header">
+                <div class="section-icon">🎯</div>
+                <h2 class="section-title">التمارين العملية</h2>
+            </div>
+            <div class="section-intro">
+                <p>اختبر فهمك وطبق ما تعلمته من خلال هذه التمارين العملية. كل تمرين يحتوي على وصف المشكلة، ثم يمكنك رؤية الحل بالضغط على الزر المخصص.</p>
+            </div>
+            
+            <!-- التمارين -->
+            <div class="exercises-container">
+                <!-- تمرين 1 -->
+                <div class="exercise-card" id="exercise-1">
+                    <div class="exercise-header">
+                        <div class="exercise-number">1</div>
+                        <div class="exercise-type type-basic">مستوى مبتدئ</div>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>إنشاء صفحة HTML أساسية</h3>
+                        <p>قم بإنشاء صفحة HTML تحتوي على:</p>
+                        <ul>
+                            <li>عنوان رئيسي (h1) باسم "مرحباً"</li>
+                            <li>فقرة ترحيبية (p)</li>
+                            <li>رابط (a) يشير إلى موقع Google</li>
+                            <li>صورة (img) مع نص بديل</li>
+                        </ul>
+                    </div>
+                    <div class="exercise-actions">
+                        <button class="btn btn-show-solution" onclick="showSolution('solution-1')">
+                            <span>👁️ عرض الحل</span>
+                        </button>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-1')">
+                            <span>↩️ العودة للتمرين</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- تمرين 2 -->
+                <div class="exercise-card" id="exercise-2">
+                    <div class="exercise-header">
+                        <div class="exercise-number">2</div>
+                        <div class="exercise-type type-intermediate">مستوى متوسط</div>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>تنسيق جدول باستخدام CSS</h3>
+                        <p>قم بتنسيق جدول باستخدام CSS بحيث يكون:</p>
+                        <ul>
+                            <li>رأس الجدول بخلفية زرقاء ونص أبيض</li>
+                            <li>صفوف متبادلة الألوان (zebra stripes)</li>
+                            <li>حدود واضحة بين الخلايا</li>
+                            <li>تأثير hover عند المرور على الصفوف</li>
+                        </ul>
+                    </div>
+                    <div class="exercise-actions">
+                        <button class="btn btn-show-solution" onclick="showSolution('solution-2')">
+                            <span>👁️ عرض الحل</span>
+                        </button>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-2')">
+                            <span>↩️ العودة للتمرين</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- تمرين 3 -->
+                <div class="exercise-card" id="exercise-3">
+                    <div class="exercise-header">
+                        <div class="exercise-number">3</div>
+                        <div class="exercise-type type-advanced">مستوى متقدم</div>
+                    </div>
+                    <div class="exercise-content">
+                        <h3>تصميم نموذج تسجيل دخول</h3>
+                        <p>صمم نموذج تسجيل دخول متجاوب مع:</p>
+                        <ul>
+                            <li>حقلين للإيميل وكلمة المرور</li>
+                            <li>زر تسجيل دخول بتأثيرات hover</li>
+                            <li>تذكرني (checkbox)</li>
+                            <li>رابط "نسيت كلمة المرور؟"</li>
+                            <li>تنسيق للأخطاء والتحذيرات</li>
+                        </ul>
+                    </div>
+                    <div class="exercise-actions">
+                        <button class="btn btn-show-solution" onclick="showSolution('solution-3')">
+                            <span>👁️ عرض الحل</span>
+                        </button>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-3')">
+                            <span>↩️ العودة للتمرين</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- قسم الحلول -->
+            <div class="solutions-section" id="solutions-section">
+                <h2>🔍 الحلول</h2>
+                
+                <!-- حل التمرين 1 -->
+                <div class="solution-card" id="solution-1" style="display: none;">
+                    <div class="solution-header">
+                        <h3 class="solution-title">حل التمرين 1: صفحة HTML أساسية</h3>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-1')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <h4>الكود الكامل:</h4>
+                        <pre style="background: #f5f5f5; padding: 15px; border-radius: 5px; overflow-x: auto;"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;صفحتي الأولى&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;مرحباً&lt;/h1&gt;
+    &lt;p&gt;أهلاً بك في صفحتي الأولى على الويب!&lt;/p&gt;
+    &lt;a href="https://www.google.com" target="_blank"&gt;اذهب إلى Google&lt;/a&gt;
+    &lt;br&gt;&lt;br&gt;
+    &lt;img src="example.jpg" alt="صورة توضيحية" width="300"&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                </div>
+                
+                <!-- حل التمرين 2 -->
+                <div class="solution-card" id="solution-2" style="display: none;">
+                    <div class="solution-header">
+                        <h3 class="solution-title">حل التمرين 2: تنسيق جدول</h3>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-2')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <h4>كود CSS:</h4>
+                        <pre style="background: #f5f5f5; padding: 15px; border-radius: 5px; overflow-x: auto;"><code>table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+th {
+    background-color: #1565C0;
+    color: white;
+    padding: 12px;
+    text-align: right;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #e3f2fd;
+    transition: background-color 0.3s;
+}</code></pre>
+                    </div>
+                </div>
+                
+                <!-- حل التمرين 3 -->
+                <div class="solution-card" id="solution-3" style="display: none;">
+                    <div class="solution-header">
+                        <h3 class="solution-title">حل التمرين 3: نموذج تسجيل دخول</h3>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-3')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <h4>كود HTML و CSS:</h4>
+                        <pre style="background: #f5f5f5; padding: 15px; border-radius: 5px; overflow-x: auto;"><code>&lt;!-- HTML --&gt;
+&lt;div class="login-form"&gt;
+    &lt;h2&gt;تسجيل الدخول&lt;/h2&gt;
+    &lt;form&gt;
+        &lt;input type="email" placeholder="البريد الإلكتروني" required&gt;
+        &lt;input type="password" placeholder="كلمة المرور" required&gt;
+        &lt;label&gt;
+            &lt;input type="checkbox"&gt; تذكرني
+        &lt;/label&gt;
+        &lt;button type="submit"&gt;تسجيل الدخول&lt;/button&gt;
+        &lt;a href="#" class="forgot-password"&gt;نسيت كلمة المرور؟&lt;/a&gt;
+    &lt;/form&gt;
+&lt;/div&gt;
+
+&lt;!-- CSS --&gt;
+.login-form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.login-form button:hover {
+    background: #45a049;
+    transform: translateY(-2px);
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- === القسم 4: التمارين التفاعلية === -->
+<section id="exercises-section" class="main-section">
+    <div class="section-badge">التمارين</div>
+    <div class="section-header">
+        <div class="section-icon">🎯</div>
+        <h2 class="section-title">التمارين التفاعلية - 4 أنواع</h2>
+    </div>
+    
+    <div class="section-intro">
+        <p>طبق ما تعلمته من خلال 4 أنواع مختلفة من التمارين، بدءاً من التجريب البسيط وصولاً للتحديات المتقدمة.</p>
+        
+        <div class="exercise-types-intro">
+            <div class="type-card" data-type="0">
+                <div class="type-icon">🧪</div>
+                <h4>النوع 0: تجريب</h4>
+                <p>تجربة الكود وتعديله بحرية</p>
+            </div>
+            <div class="type-card" data-type="1">
+                <div class="type-icon">🔤</div>
+                <h4>النوع 1: فراغات</h4>
+                <p>أملأ الفراغات في الكود</p>
+            </div>
+            <div class="type-card" data-type="2">
+                <div class="type-icon">📋</div>
+                <h4>النوع 2: تعليمات</h4>
+                <p>أنفذ الكود حسب المواصفات</p>
+            </div>
+            <div class="type-card" data-type="3">
+                <div class="type-icon">🎨</div>
+                <h4>النوع 3: نتيجة معطاة</h4>
+                <p>أكتب الكود الذي يعطي الشكل المطلوب</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- === النوع 0: التجريب === -->
+    <div class="exercise-type-section" id="type-0">
+        <div class="type-header">
+            <h3><span class="type-number">0</span> تجريب الكود</h3>
+            <p class="type-description">تعديل وتجربة الكود بحرية لترى النتائج مباشرة</p>
+        </div>
+        
+        <div class="exercises-container">
+            <!-- تمرين 0-1 -->
+            <div class="exercise-card experimental" id="exercise-0-1">
+                <div class="exercise-header">
+                    <div class="exercise-number">0.1</div>
+                    <div class="exercise-type type-experimental">تجريبي</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>تجربة ألوان CSS</h3>
+                    <p>تعدل الألوان في الكود وتشاهد النتيجة مباشرة:</p>
+                    
+                    <div class="experimental-editor">
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>🎨 محرر CSS</span>
+                            </div>
+                            <textarea class="code-input experimental-css" rows="10">.test-box {
+    width: 200px;
+    height: 200px;
+    background-color: #1565C0;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px auto;
+    transition: all 0.3s;
+}
+
+.test-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}</textarea>
+                        </div>
+                        
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>🔍 المعاينة</span>
+                            </div>
+                            <div class="preview-container">
+                                <div class="test-box">مرحباً!</div>
+                            </div>
+                            <button class="btn btn-update-preview" onclick="updatePreview(0)">
+                                🔄 تحديث المعاينة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-0-1')">
+                        👁️ عرض أمثلة للتعديل
+                    </button>
+                </div>
+                
+                <!-- أمثلة تعديل -->
+                <div class="solution-card" id="solution-0-1" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">أفكار للتجريب</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-0-1')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <div class="modification-examples">
+                            <div class="example">
+                                <h5>تغيير اللون:</h5>
+                                <pre><code>background-color: #E65100; /* برتقالي */
+background-color: #2E7D32; /* أخضر */
+background-color: #9C27B0; /* بنفسجي */</code></pre>
+                            </div>
+                            <div class="example">
+                                <h5>تغيير الشكل:</h5>
+                                <pre><code>border-radius: 50%; /* دائرة */
+border-radius: 0; /* مربع */
+border-radius: 10px 40px; /* زوايا غير متساوية */</code></pre>
+                            </div>
+                            <div class="example">
+                                <h5>إضافة تأثيرات:</h5>
+                                <pre><code>box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+border: 3px dashed white;
+background: linear-gradient(45deg, #667eea, #764ba2);</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 0-2 -->
+            <div class="exercise-card experimental" id="exercise-0-2">
+                <div class="exercise-header">
+                    <div class="exercise-number">0.2</div>
+                    <div class="exercise-type type-experimental">تجريبي</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>تجربة تأثيرات النص</h3>
+                    <p>عدل خصائص النص وشاهد التغيير فوراً:</p>
+                    
+                    <div class="experimental-editor">
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>✍️ محرر CSS</span>
+                            </div>
+                            <textarea class="code-input experimental-css" rows="10">.test-text {
+    font-family: 'Arial', sans-serif;
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.test-text:hover {
+    color: #1565C0;
+    border-color: #1565C0;
+    transform: translateY(-5px);
+}</textarea>
+                        </div>
+                        
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>🔍 المعاينة</span>
+                            </div>
+                            <div class="preview-container">
+                                <div class="test-text">جرب تعديل خصائص النص</div>
+                            </div>
+                            <button class="btn btn-update-preview" onclick="updatePreview(1)">
+                                🔄 تحديث المعاينة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-0-2')">
+                        👁️ عرض أمثلة للتعديل
+                    </button>
+                </div>
+                
+                <!-- أمثلة تعديل -->
+                <div class="solution-card" id="solution-0-2" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">أفكار للتجريب</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-0-2')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <div class="modification-examples">
+                            <div class="example">
+                                <h5>تغيير الخط:</h5>
+                                <pre><code>font-family: 'Tahoma', sans-serif;
+font-family: 'Courier New', monospace;
+font-weight: bold;
+font-style: italic;</code></pre>
+                            </div>
+                            <div class="example">
+                                <h5>تغيير المظهر:</h5>
+                                <pre><code>text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+background: linear-gradient(to right, #ff9966, #ff5e62);
+letter-spacing: 2px;
+line-height: 1.8;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 0-3 -->
+            <div class="exercise-card experimental" id="exercise-0-3">
+                <div class="exercise-header">
+                    <div class="exercise-number">0.3</div>
+                    <div class="exercise-type type-experimental">تجريبي</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>تجربة حركة CSS</h3>
+                    <p>عدل خصائص الحركة والتغيرات:</p>
+                    
+                    <div class="experimental-editor">
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>🔄 محرر CSS</span>
+                            </div>
+                            <textarea class="code-input experimental-css" rows="10">.animated-box {
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 10px;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}</textarea>
+                        </div>
+                        
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>🔍 المعاينة</span>
+                            </div>
+                            <div class="preview-container">
+                                <div class="animated-box">🎬</div>
+                            </div>
+                            <button class="btn btn-update-preview" onclick="updatePreview(2)">
+                                🔄 تحديث المعاينة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-0-3')">
+                        👁️ عرض أمثلة للتعديل
+                    </button>
+                </div>
+                
+                <!-- أمثلة تعديل -->
+                <div class="solution-card" id="solution-0-3" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">أفكار للتجريب</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-0-3')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <div class="modification-examples">
+                            <div class="example">
+                                <h5>تغيير الحركة:</h5>
+                                <pre><code>animation: rotate 3s linear infinite;
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}</code></pre>
+                            </div>
+                            <div class="example">
+                                <h5>تغيير التوقيت:</h5>
+                                <pre><code>animation-duration: 1s;
+animation-iteration-count: 3;
+animation-timing-function: ease-in-out;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- === النوع 1: كود بفراغات === -->
+    <div class="exercise-type-section" id="type-1">
+        <div class="type-header">
+            <h3><span class="type-number">1</span> كود بفراغات</h3>
+            <p class="type-description">املأ الفراغات في الكود لتحصل على النتيجة المطلوبة</p>
+        </div>
+        
+        <div class="exercises-container">
+            <!-- تمرين 1-1 (سهل) -->
+            <div class="exercise-card fill-blanks" id="exercise-1-1">
+                <div class="exercise-header">
+                    <div class="exercise-number">1.1</div>
+                    <div class="exercise-type type-basic">مستوى سهل</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>بناء صفحة HTML أساسية</h3>
+                    <p>أكمل الكود الناقص لإنشاء صفحة HTML صحيحة:</p>
+                    
+                    <div class="code-with-blanks">
+                        <pre class="blank-code"><code>&lt;!DOCTYPE <input type="text" class="blank-input" data-answer="html" maxlength="4"&gt;&gt;
+&lt;<input type="text" class="blank-input" data-answer="html" maxlength="4"&gt; lang="ar"&gt;
+&lt;head&gt;
+    &lt;meta charset="<input type="text" class="blank-input" data-answer="UTF-8" maxlength="5"&gt;&gt;
+    &lt;title&gt;صفحتي&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;<input type="text" class="blank-input" data-answer="h1" maxlength="2"&gt;&gt;مرحباً&lt;/<input type="text" class="blank-input" data-answer="h1" maxlength="2"&gt;&gt;
+    &lt;p&gt;هذه <input type="text" class="blank-input" data-answer="صفحتي"&gt; الأولى&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                    
+                    <div class="expected-result">
+                        <h4>النتيجة المتوقعة:</h4>
+                        <div class="result-preview">
+                            <div style="border: 1px solid #ddd; padding: 20px; background: white; border-radius: 5px;">
+                                <h1 style="color: #1565C0; margin: 0 0 10px 0;">مرحباً</h1>
+                                <p style="margin: 0;">هذه صفحتي الأولى</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-check-blanks" onclick="checkBlanks('exercise-1-1')">
+                        ✅ تحقق من الإجابات
+                    </button>
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-1-1')">
+                        👁️ عرض الحل الكامل
+                    </button>
+                    <button class="btn btn-reset" onclick="resetBlanks('exercise-1-1')">
+                        🔄 إعادة تعيين
+                    </button>
+                </div>
+                
+                <!-- حل التمرين -->
+                <div class="solution-card" id="solution-1-1" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">الحل الكامل</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-1-1')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ar"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;صفحتي&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;مرحباً&lt;/h1&gt;
+    &lt;p&gt;هذه صفحتي الأولى&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        <div class="solution-hint">
+                            <p><strong>💡 تلميح:</strong> تأكد من إغلاق جميع الوسوم بشكل صحيح.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 1-2 (متوسط) -->
+            <div class="exercise-card fill-blanks" id="exercise-1-2">
+                <div class="exercise-header">
+                    <div class="exercise-number">1.2</div>
+                    <div class="exercise-type type-intermediate">مستوى متوسط</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>تنسيق قائمة باستخدام CSS</h3>
+                    <p>أكمل خصائص CSS لتنسيق القائمة:</p>
+                    
+                    <div class="code-with-blanks">
+                        <pre class="blank-code"><code><span class="selector">.menu</span> {
+    <span class="property">list-style</span>: <span class="value"><input type="text" class="blank-input" data-answer="none"&gt;</span>;
+    <span class="property">padding</span>: <span class="value"><input type="text" class="blank-input" data-answer="0"&gt;</span>;
+}
+
+<span class="selector">.menu li</span> {
+    <span class="property">display</span>: <span class="value"><input type="text" class="blank-input" data-answer="inline-block"&gt;</span>;
+    <span class="property">margin</span>: <span class="value">0 <input type="text" class="blank-input" data-answer="10px"&gt;</span>;
+}
+
+<span class="selector">.menu a</span> {
+    <span class="property">color</span>: <span class="value"><input type="text" class="blank-input" data-answer="#333"&gt;</span>;
+    <span class="property">text-decoration</span>: <span class="value"><input type="text" class="blank-input" data-answer="none"&gt;</span>;
+    <span class="property">padding</span>: <span class="value">8px <input type="text" class="blank-input" data-answer="15px"&gt;</span>;
+}</code></pre>
+                    </div>
+                    
+                    <div class="expected-result">
+                        <h4>النتيجة المتوقعة:</h4>
+                        <div class="result-preview">
+                            <ul class="menu-demo" style="list-style: none; padding: 0; text-align: center;">
+                                <li style="display: inline-block; margin: 0 10px;">
+                                    <a href="#" style="color: #333; text-decoration: none; padding: 8px 15px; background: #f5f5f5; border-radius: 4px;">الرئيسية</a>
+                                </li>
+                                <li style="display: inline-block; margin: 0 10px;">
+                                    <a href="#" style="color: #333; text-decoration: none; padding: 8px 15px; background: #f5f5f5; border-radius: 4px;">منتجات</a>
+                                </li>
+                                <li style="display: inline-block; margin: 0 10px;">
+                                    <a href="#" style="color: #333; text-decoration: none; padding: 8px 15px; background: #f5f5f5; border-radius: 4px;">اتصل بنا</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-check-blanks" onclick="checkBlanks('exercise-1-2')">
+                        ✅ تحقق من الإجابات
+                    </button>
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-1-2')">
+                        👁️ عرض الحل الكامل
+                    </button>
+                    <button class="btn btn-reset" onclick="resetBlanks('exercise-1-2')">
+                        🔄 إعادة تعيين
+                    </button>
+                </div>
+                
+                <!-- حل التمرين -->
+                <div class="solution-card" id="solution-1-2" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">الحل الكامل</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-1-2')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <pre><code>.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.menu a {
+    color: #333;
+    text-decoration: none;
+    padding: 8px 15px;
+}</code></pre>
+                        <div class="solution-hint">
+                            <p><strong>💡 تلميح:</strong> <code>inline-block</code> يجعل العناصر في سطر مع إمكانية إضافة margin وpadding.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 1-3 (صعب) -->
+            <div class="exercise-card fill-blanks" id="exercise-1-3">
+                <div class="exercise-header">
+                    <div class="exercise-number">1.3</div>
+                    <div class="exercise-type type-advanced">مستوى صعب</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>إنشاء تخطيط شبكي (Grid)</h3>
+                    <p>أكمل خصائص Grid CSS لإنشاء التخطيط:</p>
+                    
+                    <div class="code-with-blanks">
+                        <pre class="blank-code"><code><span class="selector">.container</span> {
+    <span class="property">display</span>: <span class="value"><input type="text" class="blank-input" data-answer="grid"&gt;</span>;
+    <span class="property">grid-template-columns</span>: <span class="value"><input type="text" class="blank-input" data-answer="repeat(3, 1fr)"&gt;</span>;
+    <span class="property">gap</span>: <span class="value"><input type="text" class="blank-input" data-answer="20px"&gt;</span>;
+    <span class="property">padding</span>: <span class="value"><input type="text" class="blank-input" data-answer="20px"&gt;</span>;
+}
+
+<span class="selector">.item</span> {
+    <span class="property">background</span>: <span class="value"><input type="text" class="blank-input" data-answer="#1565C0"&gt;</span>;
+    <span class="property">color</span>: <span class="value"><input type="text" class="blank-input" data-answer="white"&gt;</span>;
+    <span class="property">padding</span>: <span class="value"><input type="text" class="blank-input" data-answer="20px"&gt;</span>;
+    <span class="property">border-radius</span>: <span class="value"><input type="text" class="blank-input" data-answer="8px"&gt;</span>;
+}
+
+<span class="selector">.item-1</span> {
+    <span class="property">grid-column</span>: <span class="value"><input type="text" class="blank-input" data-answer="span 2"&gt;</span>;
+}</code></pre>
+                    </div>
+                    
+                    <div class="expected-result">
+                        <h4>النتيجة المتوقعة:</h4>
+                        <div class="result-preview">
+                            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 20px; background: #f5f5f5; border-radius: 8px;">
+                                <div style="background: #1565C0; color: white; padding: 20px; border-radius: 8px; grid-column: span 2;">العنصر 1</div>
+                                <div style="background: #1565C0; color: white; padding: 20px; border-radius: 8px;">العنصر 2</div>
+                                <div style="background: #1565C0; color: white; padding: 20px; border-radius: 8px;">العنصر 3</div>
+                                <div style="background: #1565C0; color: white; padding: 20px; border-radius: 8px;">العنصر 4</div>
+                                <div style="background: #1565C0; color: white; padding: 20px; border-radius: 8px;">العنصر 5</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-check-blanks" onclick="checkBlanks('exercise-1-3')">
+                        ✅ تحقق من الإجابات
+                    </button>
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-1-3')">
+                        👁️ عرض الحل الكامل
+                    </button>
+                    <button class="btn btn-reset" onclick="resetBlanks('exercise-1-3')">
+                        🔄 إعادة تعيين
+                    </button>
+                </div>
+                
+                <!-- حل التمرين -->
+                <div class="solution-card" id="solution-1-3" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">الحل الكامل</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-1-3')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <pre><code>.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.item {
+    background: #1565C0;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.item-1 {
+    grid-column: span 2;
+}</code></pre>
+                        <div class="solution-hint">
+                            <p><strong>💡 تلميح:</strong> <code>repeat(3, 1fr)</code> يعني 3 أعمدة متساوية العرض.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- === النوع 2: تعليمات مباشرة === -->
+    <div class="exercise-type-section" id="type-2">
+        <div class="type-header">
+            <h3><span class="type-number">2</span> تعليمات مباشرة</h3>
+            <p class="type-description">أنشئ الكود حسب المواصفات المطلوبة</p>
+        </div>
+        
+        <div class="exercises-container">
+            <!-- تمرين 2-1 (سهل) -->
+            <div class="exercise-card instructions" id="exercise-2-1">
+                <div class="exercise-header">
+                    <div class="exercise-number">2.1</div>
+                    <div class="exercise-type type-basic">مستوى سهل</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>إنشاء قائمة غير مرتبة</h3>
+                    <div class="requirements">
+                        <h4>المتطلبات:</h4>
+                        <ul>
+                            <li>قائمة غير مرتبة (ul) تحتوي على 4 عناصر</li>
+                            <li>العناصر: "تفاح"، "موز"، "برتقال"، "فراولة"</li>
+                            <li>نوع التعداد: دوائر (disc)</li>
+                            <li>أضف عنوان h3: "الفواكه المفضلة"</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="code-editor">
+                        <div class="editor-header">
+                            <span>📝 محرر HTML</span>
+                            <button class="btn-editor-hint" onclick="toggleHint('hint-2-1')">💡 تلميح</button>
+                        </div>
+                        <textarea class="code-input" id="code-2-1" placeholder="اكتب كود HTML هنا..." rows="8"></textarea>
+                        <div class="editor-actions">
+                            <button class="btn btn-preview" onclick="previewCode('code-2-1', 'preview-2-1')">
+                                🔍 معاينة النتيجة
+                            </button>
+                            <button class="btn btn-clear" onclick="clearCode('code-2-1')">
+                                🗑️ مسح الكود
+                            </button>
+                        </div>
+                        
+                        <div class="hint-box" id="hint-2-1" style="display: none;">
+                            <p><strong>💡 تلميح:</strong> ابدأ بـ <code>&lt;h3&gt;</code> ثم <code>&lt;ul&gt;</code> ثم <code>&lt;li&gt;</code> لكل فاكهة.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="preview-area" id="preview-2-1">
+                        <h4>معاينة النتيجة:</h4>
+                        <div class="preview-container"></div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-compare-solution" onclick="compareSolution('solution-2-1', 'code-2-1')">
+                        🔄 مقارنة مع الحل
+                    </button>
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-2-1')">
+                        👁️ عرض الحل النموذجي
+                    </button>
+                </div>
+                
+                <!-- حل التمرين -->
+                <div class="solution-card" id="solution-2-1" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">الحل النموذجي</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-2-1')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <pre><code>&lt;h3&gt;الفواكه المفضلة&lt;/h3&gt;
+&lt;ul&gt;
+    &lt;li&gt;تفاح&lt;/li&gt;
+    &lt;li&gt;موز&lt;/li&gt;
+    &lt;li&gt;برتقال&lt;/li&gt;
+    &lt;li&gt;فراولة&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 2-2 (متوسط) -->
+            <div class="exercise-card instructions" id="exercise-2-2">
+                <div class="exercise-header">
+                    <div class="exercise-number">2.2</div>
+                    <div class="exercise-type type-intermediate">مستوى متوسط</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>تصميم بطاقة (Card)</h3>
+                    <div class="requirements">
+                        <h4>المتطلبات:</h4>
+                        <ul>
+                            <li>بطاقة بعرض 300px مع حدود دائرية</li>
+                            <li>صورة خلفية بارتفاع 150px (استخدم لون كبديل)</li>
+                            <li>عنوان h4 ونص وصف</li>
+                            <li>زر "اقرأ المزيد" بلون مناسب</li>
+                            <li>ظل خفيف وتأثير hover</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dual-editor">
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>📝 محرر HTML</span>
+                            </div>
+                            <textarea class="code-input" id="html-2-2" rows="10">&lt;div class="card"&gt;
+    &lt;!-- اكتب الكود هنا --&gt;
+&lt;/div&gt;</textarea>
+                        </div>
+                        
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>🎨 محرر CSS</span>
+                            </div>
+                            <textarea class="code-input" id="css-2-2" rows="10">.card {
+    /* اكتب خصائص CSS هنا */
+}</textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="editor-actions">
+                        <button class="btn btn-preview" onclick="previewDualCode('html-2-2', 'css-2-2', 'preview-2-2')">
+                            🔍 معاينة النتيجة
+                        </button>
+                        <button class="btn btn-clear" onclick="clearDualCode('html-2-2', 'css-2-2')">
+                            🗑️ مسح الكود
+                        </button>
+                    </div>
+                    
+                    <div class="preview-area" id="preview-2-2">
+                        <h4>معاينة النتيجة:</h4>
+                        <div class="preview-container"></div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-compare-solution" onclick="compareDualSolution('solution-2-2', 'html-2-2', 'css-2-2')">
+                        🔄 مقارنة مع الحل
+                    </button>
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-2-2')">
+                        👁️ عرض الحل النموذجي
+                    </button>
+                </div>
+                
+                <!-- حل التمرين -->
+                <div class="solution-card" id="solution-2-2" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">الحل النموذجي</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-2-2')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <div class="solution-code">
+                            <h5>HTML:</h5>
+                            <pre><code>&lt;div class="card"&gt;
+    &lt;div class="card-image"&gt;&lt;/div&gt;
+    &lt;div class="card-content"&gt;
+        &lt;h4&gt;عنوان البطاقة&lt;/h4&gt;
+        &lt;p&gt;هذا نص وصفي للبطاقة يمكن أن يحتوي على عدة جمل.&lt;/p&gt;
+        &lt;button class="card-button"&gt;اقرأ المزيد&lt;/button&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                            
+                            <h5>CSS:</h5>
+                            <pre><code>.card {
+    width: 300px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    background: white;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card-image {
+    height: 150px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h4 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.card-content p {
+    color: #666;
+    line-height: 1.6;
+    margin: 0 0 15px 0;
+}
+
+.card-button {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 2-3 (صعب) -->
+            <div class="exercise-card instructions" id="exercise-2-3">
+                <div class="exercise-header">
+                    <div class="exercise-number">2.3</div>
+                    <div class="exercise-type type-advanced">مستوى صعب</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>تخطيط صفحة كاملة</h3>
+                    <div class="requirements">
+                        <h4>المتطلبات:</h4>
+                        <ul>
+                            <li>رأس (header) بعرض كامل وارتفاع 80px</li>
+                            <li>شريط جانبي (sidebar) بعرض 250px</li>
+                            <li>محتوى رئيسي يأخذ المساحة المتبقية</li>
+                            <li>فوتير (footer) بعرض كامل</li>
+                            <li>استخدم Flexbox أو Grid</li>
+                            <li>الصفحة يجب أن تكون متجاوبة</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dual-editor">
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>📝 محرر HTML</span>
+                            </div>
+                            <textarea class="code-input" id="html-2-3" rows="12">&lt;div class="layout"&gt;
+    &lt;!-- اكتب هيكل الصفحة هنا --&gt;
+&lt;/div&gt;</textarea>
+                        </div>
+                        
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>🎨 محرر CSS</span>
+                            </div>
+                            <textarea class="code-input" id="css-2-3" rows="12">.layout {
+    /* ابدأ هنا */
+}
+
+/* أضف المزيد من القواعد حسب الحاجة */</textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="editor-actions">
+                        <button class="btn btn-preview" onclick="previewDualCode('html-2-3', 'css-2-3', 'preview-2-3')">
+                            🔍 معاينة النتيجة
+                        </button>
+                        <button class="btn btn-clear" onclick="clearDualCode('html-2-3', 'css-2-3')">
+                            🗑️ مسح الكود
+                        </button>
+                    </div>
+                    
+                    <div class="preview-area" id="preview-2-3">
+                        <h4>معاينة النتيجة:</h4>
+                        <div class="preview-container"></div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-compare-solution" onclick="compareDualSolution('solution-2-3', 'html-2-3', 'css-2-3')">
+                        🔄 مقارنة مع الحل
+                    </button>
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-2-3')">
+                        👁️ عرض الحل النموذجي
+                    </button>
+                </div>
+                
+                <!-- حل التمرين -->
+                <div class="solution-card" id="solution-2-3" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">الحل النموذجي</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-2-3')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <div class="solution-code">
+                            <h5>HTML:</h5>
+                            <pre><code>&lt;div class="layout"&gt;
+    &lt;header&gt;رأس الصفحة&lt;/header&gt;
+    &lt;div class="main-content"&gt;
+        &lt;aside class="sidebar"&gt;الشريط الجانبي&lt;/aside&gt;
+        &lt;main class="content"&gt;المحتوى الرئيسي&lt;/main&gt;
+    &lt;/div&gt;
+    &lt;footer&gt;فوتير الصفحة&lt;/footer&gt;
+&lt;/div&gt;</code></pre>
+                            
+                            <h5>CSS:</h5>
+                            <pre><code>.layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #1565C0;
+    color: white;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.main-content {
+    display: flex;
+    flex: 1;
+}
+
+.sidebar {
+    width: 250px;
+    background: #f5f5f5;
+    padding: 20px;
+    border-right: 1px solid #e0e0e0;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    background: white;
+}
+
+footer {
+    background: #424242;
+    color: white;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #e0e0e0;
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- === النوع 3: النتيجة المعطاة === -->
+    <div class="exercise-type-section" id="type-3">
+        <div class="type-header">
+            <h3><span class="type-number">3</span> النتيجة المعطاة</h3>
+            <p class="type-description">أنشئ الكود الذي ينتج الشكل المطلوب</p>
+        </div>
+        
+        <div class="exercises-container">
+            <!-- تمرين 3-1 (سهل) -->
+            <div class="exercise-card reverse-engineering" id="exercise-3-1">
+                <div class="exercise-header">
+                    <div class="exercise-number">3.1</div>
+                    <div class="exercise-type type-basic">مستوى سهل</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>زر بتأثير hover</h3>
+                    <div class="given-result">
+                        <h4>النتيجة المطلوبة:</h4>
+                        <div class="result-display">
+                            <button class="demo-button" 
+                                    style="padding: 12px 30px; background: #4CAF50; color: white; border: none; border-radius: 25px; font-size: 16px; font-weight: bold; cursor: pointer; transition: all 0.3s;"
+                                    onmouseover="this.style.backgroundColor='#45a049'; this.style.transform='translateY(-2px)'; this.style.boxShadow='0 5px 15px rgba(0,0,0,0.2)';"
+                                    onmouseout="this.style.backgroundColor='#4CAF50'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+                                انقر هنا
+                            </button>
+                            <p style="margin-top: 10px; color: #666; font-size: 14px;">جرّب المرور بالماوس فوق الزر</p>
+                        </div>
+                    </div>
+                    
+                    <div class="code-editor">
+                        <div class="editor-header">
+                            <span>📝 اكتب الكود الكامل (HTML + CSS)</span>
+                        </div>
+                        <textarea class="code-input" id="code-3-1" rows="10" placeholder="اكتب الكود الذي ينتج الزر أعلاه..."></textarea>
+                        <div class="editor-actions">
+                            <button class="btn btn-preview" onclick="previewCode('code-3-1', 'preview-3-1')">
+                                🔍 معاينة النتيجة
+                            </button>
+                            <button class="btn btn-clear" onclick="clearCode('code-3-1')">
+                                🗑️ مسح الكود
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="preview-area" id="preview-3-1">
+                        <h4>معاينة نتيجة كودك:</h4>
+                        <div class="preview-container"></div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-compare-solution" onclick="compareSolution('solution-3-1', 'code-3-1')">
+                        🔄 مقارنة مع الحل
+                    </button>
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-3-1')">
+                        👁️ عرض الحل النموذجي
+                    </button>
+                </div>
+                
+                <!-- حل التمرين -->
+                <div class="solution-card" id="solution-3-1" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">الحل النموذجي</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-3-1')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <pre><code>&lt;style&gt;
+.my-button {
+    padding: 12px 30px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.my-button:hover {
+    background: #45a049;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+&lt;/style&gt;
+
+&lt;button class="my-button"&gt;انقر هنا&lt;/button&gt;</code></pre>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 3-2 (متوسط) -->
+            <div class="exercise-card reverse-engineering" id="exercise-3-2">
+                <div class="exercise-header">
+                    <div class="exercise-number">3.2</div>
+                    <div class="exercise-type type-intermediate">مستوى متوسط</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>شريط التنقل (Navbar)</h3>
+                    <div class="given-result">
+                        <h4>النتيجة المطلوبة:</h4>
+                        <div class="result-display">
+                            <nav style="background: #1565C0; padding: 0 20px; height: 60px; display: flex; align-items: center; justify-content: space-between; border-radius: 8px;">
+                                <div style="color: white; font-size: 20px; font-weight: bold;">شعار</div>
+                                <ul style="list-style: none; padding: 0; margin: 0; display: flex; gap: 20px;">
+                                    <li><a href="#" style="color: white; text-decoration: none; padding: 8px 16px; border-radius: 4px; transition: background 0.3s;">الرئيسية</a></li>
+                                    <li><a href="#" style="color: white; text-decoration: none; padding: 8px 16px; border-radius: 4px; transition: background 0.3s;">المنتجات</a></li>
+                                    <li><a href="#" style="color: white; text-decoration: none; padding: 8px 16px; border-radius: 4px; transition: background 0.3s;">الاتصال</a></li>
+                                </ul>
+                            </nav>
+                            <p style="margin-top: 10px; color: #666; font-size: 14px;">يجب أن يكون الشريط متجاوباً مع الشاشات الصغيرة</p>
+                        </div>
+                    </div>
+                    
+                    <div class="dual-editor">
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>📝 محرر HTML</span>
+                            </div>
+                            <textarea class="code-input" id="html-3-2" rows="12" placeholder="اكتب هيكل شريط التنقل..."></textarea>
+                        </div>
+                        
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>🎨 محرر CSS</span>
+                            </div>
+                            <textarea class="code-input" id="css-3-2" rows="12" placeholder="اكتب تنسيقات شريط التنقل..."></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="editor-actions">
+                        <button class="btn btn-preview" onclick="previewDualCode('html-3-2', 'css-3-2', 'preview-3-2')">
+                            🔍 معاينة النتيجة
+                        </button>
+                        <button class="btn btn-clear" onclick="clearDualCode('html-3-2', 'css-3-2')">
+                            🗑️ مسح الكود
+                        </button>
+                    </div>
+                    
+                    <div class="preview-area" id="preview-3-2">
+                        <h4>معاينة نتيجة كودك:</h4>
+                        <div class="preview-container"></div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-compare-solution" onclick="compareDualSolution('solution-3-2', 'html-3-2', 'css-3-2')">
+                        🔄 مقارنة مع الحل
+                    </button>
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-3-2')">
+                        👁️ عرض الحل النموذجي
+                    </button>
+                </div>
+                
+                <!-- حل التمرين -->
+                <div class="solution-card" id="solution-3-2" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">الحل النموذجي</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-3-2')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <div class="solution-code">
+                            <h5>HTML:</h5>
+                            <pre><code>&lt;nav class="navbar"&gt;
+    &lt;div class="logo"&gt;شعار&lt;/div&gt;
+    &lt;ul class="nav-links"&gt;
+        &lt;li&gt;&lt;a href="#"&gt;الرئيسية&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;المنتجات&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="#"&gt;الاتصال&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+                            
+                            <h5>CSS:</h5>
+                            <pre><code>.navbar {
+    background: #1565C0;
+    padding: 0 20px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.nav-links a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+    }
+    
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+        width: 100%;
+    }
+    
+    .nav-links a {
+        display: block;
+        text-align: center;
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 3-3 (صعب) -->
+            <div class="exercise-card reverse-engineering" id="exercise-3-3">
+                <div class="exercise-header">
+                    <div class="exercise-number">3.3</div>
+                    <div class="exercise-type type-advanced">مستوى صعب</div>
+                </div>
+                <div class="exercise-content">
+                    <h3>معرض صور (Gallery)</h3>
+                    <div class="given-result">
+                        <h4>النتيجة المطلوبة:</h4>
+                        <div class="result-display">
+                            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; padding: 20px; background: #f5f5f5; border-radius: 10px;">
+                                <div style="background: #1565C0; color: white; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: 24px; border-radius: 8px;">صورة 1</div>
+                                <div style="background: #E65100; color: white; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: 24px; border-radius: 8px;">صورة 2</div>
+                                <div style="background: #2E7D32; color: white; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: 24px; border-radius: 8px;">صورة 3</div>
+                                <div style="background: #9C27B0; color: white; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: 24px; border-radius: 8px;">صورة 4</div>
+                            </div>
+                            <p style="margin-top: 10px; color: #666; font-size: 14px;">المعرض يجب أن يكون متجاوباً مع تأثير hover على العناصر</p>
+                        </div>
+                    </div>
+                    
+                    <div class="dual-editor">
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>📝 محرر HTML</span>
+                            </div>
+                            <textarea class="code-input" id="html-3-3" rows="12" placeholder="اكتب هيكل معرض الصور..."></textarea>
+                        </div>
+                        
+                        <div class="editor-panel">
+                            <div class="editor-header">
+                                <span>🎨 محرر CSS</span>
+                            </div>
+                            <textarea class="code-input" id="css-3-3" rows="12" placeholder="اكتب تنسيقات معرض الصور..."></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="editor-actions">
+                        <button class="btn btn-preview" onclick="previewDualCode('html-3-3', 'css-3-3', 'preview-3-3')">
+                            🔍 معاينة النتيجة
+                        </button>
+                        <button class="btn btn-clear" onclick="clearDualCode('html-3-3', 'css-3-3')">
+                            🗑️ مسح الكود
+                        </button>
+                    </div>
+                    
+                    <div class="preview-area" id="preview-3-3">
+                        <h4>معاينة نتيجة كودك:</h4>
+                        <div class="preview-container"></div>
+                    </div>
+                </div>
+                <div class="exercise-actions">
+                    <button class="btn btn-compare-solution" onclick="compareDualSolution('solution-3-3', 'html-3-3', 'css-3-3')">
+                        🔄 مقارنة مع الحل
+                    </button>
+                    <button class="btn btn-show-solution" onclick="showSolution('solution-3-3')">
+                        👁️ عرض الحل النموذجي
+                    </button>
+                </div>
+                
+                <!-- حل التمرين -->
+                <div class="solution-card" id="solution-3-3" style="display: none;">
+                    <div class="solution-header">
+                        <h4 class="solution-title">الحل النموذجي</h4>
+                        <button class="btn btn-back-to-exercise" onclick="backToExercise('exercise-3-3')">
+                            ↩️ العودة للتمرين
+                        </button>
+                    </div>
+                    <div class="solution-content">
+                        <div class="solution-code">
+                            <h5>HTML:</h5>
+                            <pre><code>&lt;div class="gallery"&gt;
+    &lt;div class="gallery-item"&gt;صورة 1&lt;/div&gt;
+    &lt;div class="gallery-item"&gt;صورة 2&lt;/div&gt;
+    &lt;div class="gallery-item"&gt;صورة 3&lt;/div&gt;
+    &lt;div class="gallery-item"&gt;صورة 4&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                            
+                            <h5>CSS:</h5>
+                            <pre><code>.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.gallery-item {
+    background: #1565C0;
+    color: white;
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    border-radius: 8px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.gallery-item:nth-child(2) { background: #E65100; }
+.gallery-item:nth-child(3) { background: #2E7D32; }
+.gallery-item:nth-child(4) { background: #9C27B0; }
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    filter: brightness(1.1);
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .gallery-item {
+        font-size: 20px;
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<script src="script.js"></script>
+        <!-- الفوتر -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <p>✅ تم بناء هذا الدليل بدقة بناءً على المحتوى الأكاديمي لدورات HTML و CSS</p>
+                <p>📚 جميع الحقوق محفوظة © 2024 - دليل HTML و CSS الشامل</p>
+                <p>🎓 مصمم خصيصاً للطلاب والمطورين المبتدئين</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+       
+    </script>
+</body>
+</html>
